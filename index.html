@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kim Hằng — Content Marketing Portfolio</title>
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="description" content="Portfolio Trần Thị Kim Hằng: content marketing, video ngắn, xây kênh và Facebook Ads.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#040d09; --bg2:#08170f; --ink:#f0fbf2; --muted:#b4cfbd; --dim:#7c9886;
+  --red:#1f9d5c; --red2:#34d27a; --orange:#8fd94a; --amber:#c8ec6e; --wine:#0b3a26;
+  --glass:rgba(228,252,234,.07); --glass2:rgba(228,252,234,.12); --line:rgba(196,240,210,.16);
+  --grad:linear-gradient(120deg,#08361f 0%,#127a45 38%,#2bb365 68%,#b4e35a 100%);
+  --display:"Montserrat","Plus Jakarta Sans",system-ui,sans-serif;
+  --label:"Space Grotesk","Plus Jakarta Sans",system-ui,sans-serif;
+  --title:"Plus Jakarta Sans","Montserrat",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,sans-serif;
+  --r:22px; --wrap:1200px;
+  --st:rgba(30,96,64,.2);
+  --stripes:repeating-linear-gradient(90deg,var(--st) 0 34px,transparent 34px 70px,var(--st) 70px 92px,transparent 92px 150px,var(--st) 150px 196px,transparent 196px 214px,var(--st) 214px 230px,transparent 230px 300px,var(--st) 300px 352px,transparent 352px 380px,var(--st) 380px 398px,transparent 398px 470px,var(--st) 470px 500px,transparent 500px 540px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{overflow-x:hidden;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+
+/* ---------- background bokeh ---------- */
+.bokeh{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.bokeh i{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(137,231,80,.55),rgba(49,207,29,0) 70%);filter:blur(1px);animation:float 14s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-38px)}}
+main,header,footer{position:relative;z-index:1}
+
+/* ---------- labels ---------- */
+.label{font-family:var(--label);font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.label .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red2);margin-right:9px;box-shadow:0 0 12px var(--red2);vertical-align:1px}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(4,12,9,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--red2);box-shadow:0 0 14px var(--red2)}
+.brand span{color:var(--dim);font-weight:700}
+.nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+.nav ul a{font-family:var(--label);font-weight:600;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:13px 22px;border-radius:12px;background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;box-shadow:0 8px 28px rgba(42,174,110,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(31,218,92,.6),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn.ghost{background:var(--glass);box-shadow:inset 0 0 0 1px var(--line)}
+.nav .btn{padding:10px 18px;font-size:12px}
+.lang{display:flex;padding:3px;border-radius:999px;border:1px solid var(--line);background:rgba(8,23,15,.6)}
+.lang button{font-family:var(--label);font-weight:700;font-size:11.5px;letter-spacing:.1em;color:var(--dim);background:none;border:0;padding:6px 11px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.lang button.on{background:var(--grad);color:#04110a}
+.lang button:not(.on):hover{color:var(--ink)}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;padding:110px 0 60px;position:relative;overflow:hidden;
+  background:
+   radial-gradient(60% 55% at 50% 58%,rgba(42,174,110,.42),transparent 70%),
+   radial-gradient(40% 40% at 88% 18%,rgba(84,225,43,.28),transparent 70%),
+   radial-gradient(45% 45% at 8% 85%,rgba(19,87,58,.6),transparent 70%),
+   linear-gradient(180deg,#06120d,#040c09)}
+.hero::after{content:"";position:absolute;inset:0;background:var(--stripes);--st:rgba(40,120,80,.16);pointer-events:none;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.mega{font-family:var(--display);font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.02em;
+  font-size:min(calc((100vw - 48px) / 7),187px);text-align:center;margin-top:18px;white-space:nowrap;
+  background:linear-gradient(100deg,#cff7c8 0%,#30b66b 22%,#208b5b 40%,#effce9 50%,#208b5b 60%,#30b66b 78%,#cff7c8 100%);
+  background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:1.5px rgba(82,230,78,.55);filter:drop-shadow(0 0 28px rgba(29,207,86,.55));
+  animation:shine 7s linear infinite;user-select:none}
+@keyframes shine{to{background-position:-220% 0}}
+.hero-grid{display:grid;grid-template-columns:1fr 360px 1fr;gap:30px;align-items:end;margin-top:14px;position:relative;z-index:2}
+.hello{font-family:var(--label);font-weight:600;letter-spacing:.2em;font-size:13px;color:var(--muted);text-transform:uppercase}
+.name{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(34px,4.2vw,56px);line-height:1.08;letter-spacing:-.01em;margin:8px 0 10px}
+.role{font-family:var(--label);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--red2)}
+.intro{color:var(--muted);font-size:15px;margin:16px 0 18px;max-width:440px}
+.mini-h{font-family:var(--label);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin:16px 0 8px}
+.toolline{font-family:var(--label);font-weight:600;font-size:13.5px;color:var(--ink)}
+.toolline em{font-style:normal;color:var(--red2);margin:0 8px}
+.contact-mini{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--label);font-weight:600;font-size:13.5px}
+.contact-mini a{border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .2s,color .2s}
+.contact-mini a:hover{border-color:var(--red2);color:#fff}
+.portrait{position:relative;height:520px;display:flex;align-items:flex-end;justify-content:center;margin-top:-170px}
+.ring{position:absolute;left:50%;top:44px;width:330px;height:330px;transform:translateX(-50%);border-radius:50%;
+  border:3px solid rgba(230,251,224,.95);box-shadow:0 0 22px 6px rgba(29,207,86,.85),0 0 90px 30px rgba(42,174,110,.55),inset 0 0 40px rgba(29,207,86,.6)}
+.portrait img{position:relative;height:500px;width:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.55));-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent);mask-image:linear-gradient(180deg,#000 82%,transparent)}
+.stats{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.stat{padding:16px 0;border-bottom:1px solid var(--line);min-width:220px}
+.stat:last-child{border:0}
+.stat b{display:block;font-family:var(--display);font-weight:900;font-size:50px;line-height:1;background:linear-gradient(180deg,#ecfbe6,#31b76b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 16px rgba(31,218,92,.45))}
+.stat span{font-family:var(--label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.scroll-hint{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);font-family:var(--label);font-size:11px;letter-spacing:.24em;color:var(--dim);text-transform:uppercase;z-index:3}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--grad);overflow:hidden;border-block:1px solid rgba(210,247,198,.35);transform:rotate(-1.2deg);margin:10px -20px 0;box-shadow:0 10px 40px rgba(42,174,110,.35)}
+.marquee .track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marquee span{font-family:var(--display);font-weight:900;font-size:22px;text-transform:uppercase;letter-spacing:.02em;padding:14px 0;white-space:nowrap;color:#f3fdee}
+.marquee span::after{content:"✦";margin:0 26px;color:#d6f4b3}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.sec-title{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(38px,5.4vw,72px);line-height:1.02;letter-spacing:-.015em;margin-top:10px}
+.sec-title .o{-webkit-text-stroke:1.5px rgba(173,243,172,.7);color:transparent}
+.sec-note{color:var(--muted);max-width:420px;font-size:15px}
+
+/* glass panel with glowing side bar (Behance-style) */
+.glass{background:linear-gradient(160deg,rgba(231,251,228,.1),rgba(231,251,228,.035));border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 20px 50px rgba(0,0,0,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);position:relative}
+.glass.bar{padding-left:44px}
+.glass.bar::before{content:"";position:absolute;left:18px;top:22px;bottom:22px;width:6px;border-radius:6px;background:linear-gradient(180deg,#b1ea69,#30b56a 45%,#166241);box-shadow:0 0 16px rgba(30,214,60,.8)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+.skillbox{padding:30px 30px 30px 50px}
+.skillbox h3{font-family:var(--title);font-weight:800;font-size:20px;margin-bottom:6px}
+.skillbox p{color:var(--muted);font-size:14.5px;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-family:var(--label);font-weight:600;font-size:13.5px;padding:9px 15px;border-radius:999px;background:rgba(231,251,228,.07);border:1px solid var(--line);transition:background .2s,border-color .2s,transform .2s}
+.chip:hover{background:rgba(31,221,74,.18);border-color:rgba(43,225,63,.6);transform:translateY(-2px)}
+.chip.hot{background:linear-gradient(135deg,rgba(42,174,110,.85),rgba(84,225,43,.85));border-color:rgba(197,245,180,.5);box-shadow:0 6px 18px rgba(42,174,110,.35)}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.edu .glass{padding:26px 26px 26px 50px}
+.edu b{display:block;font-family:var(--display);font-weight:900;font-size:40px;line-height:1;color:var(--amber)}
+.edu span{color:var(--muted);font-size:14px}
+
+/* project overview cards */
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pcard{border-radius:26px;overflow:hidden;position:relative;border:1px solid var(--line);background:var(--bg2);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.pcard:hover{transform:translateY(-6px);box-shadow:0 30px 70px rgba(42,174,110,.3)}
+.pcard .shot{height:300px;position:relative;overflow:hidden;background:var(--grad)}
+.pcard .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(4,12,9,.85))}
+.collage{position:absolute;inset:26px 26px 0;display:flex;gap:14px;justify-content:center;align-items:flex-start}
+.collage img{border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.45);object-fit:cover;transition:transform .5s}
+.pcard:hover .collage img:nth-child(1){transform:rotate(-4deg) translateY(6px)}
+.pcard:hover .collage img:nth-child(3){transform:rotate(4deg) translateY(6px)}
+.pcard .body{padding:26px 30px 30px}
+.pcard .num{position:absolute;top:18px;left:20px;z-index:2;font-family:var(--display);font-weight:900;font-size:15px;background:rgba(4,12,9,.6);border:1px solid rgba(211,248,207,.35);padding:6px 12px;border-radius:10px;backdrop-filter:blur(6px)}
+.pcard h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:27px;line-height:1.15;margin:8px 0}
+.pcard p{color:var(--muted);font-size:14.5px}
+.more{display:inline-flex;gap:8px;align-items:center;margin-top:16px;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.more i{transition:transform .2s;font-style:normal}
+.pcard:hover .more i{transform:translateX(6px)}
+
+/* chapter plate */
+.chapter{padding-top:90px}
+.plate{border-radius:30px;padding:56px 50px;position:relative;overflow:hidden;background:var(--grad);box-shadow:0 30px 80px rgba(42,174,110,.35),inset 0 1px 0 rgba(255,255,255,.35)}
+.plate::before{content:"";position:absolute;inset:14px;border-radius:22px;border:1px solid rgba(236,251,229,.35);background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,0) 40%);pointer-events:none}
+.plate::after{content:"";position:absolute;right:-80px;top:-80px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(215,243,172,.55),transparent 65%)}
+.plate .k{font-family:var(--display);font-weight:900;font-size:clamp(90px,14vw,190px);line-height:.8;position:absolute;right:40px;bottom:-14px;color:rgba(236,251,229,.16);letter-spacing:-.04em}
+.plate .label{color:#effbe4;opacity:.95}
+.plate h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(36px,5.6vw,74px);line-height:1.02;letter-spacing:-.015em;margin:12px 0 14px;max-width:880px;text-shadow:0 4px 30px rgba(12,84,55,.45)}
+.plate p{max-width:720px;font-size:16.5px;color:#ecfce7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);margin-top:30px;border-radius:18px;overflow:hidden;background:rgba(7,35,25,.28);border:1px solid rgba(223,249,216,.3);position:relative;z-index:1}
+.meta div{padding:16px 20px;border-right:1px solid rgba(223,249,216,.2)}
+.meta div:last-child{border:0}
+.meta small{display:block;font-family:var(--label);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#cff7c7}
+.meta b{font-family:var(--title);font-weight:800;font-size:16.5px}
+
+/* case study steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.step{padding:24px 22px;border-radius:20px;background:var(--glass);border:1px solid var(--line);position:relative}
+.step .n{font-family:var(--display);font-weight:900;font-size:34px;line-height:1;color:transparent;-webkit-text-stroke:1.2px rgba(88,229,71,.8)}
+.step h4{font-family:var(--label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;color:var(--amber);margin:10px 0 8px}
+.step p{font-size:14.5px;color:var(--muted)}
+.step.win{background:linear-gradient(160deg,rgba(42,174,110,.35),rgba(84,225,43,.18));border-color:rgba(64,228,70,.55)}
+.step.win p{color:var(--ink)}
+
+/* big numbers */
+.bignums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+.bn{padding:24px;border-radius:20px;background:rgba(231,251,228,.05);border:1px solid var(--line)}
+.bn b{display:block;font-family:var(--display);font-weight:900;font-size:46px;line-height:1.05;background:linear-gradient(180deg,#f1fced,#32bc6e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bn span{font-size:13.5px;color:var(--muted)}
+.bn.hl{background:linear-gradient(150deg,rgba(42,174,110,.3),rgba(84,225,43,.12));border-color:rgba(57,227,68,.5)}
+
+.block{margin-top:26px;padding:34px 34px 34px 60px}
+.block-h{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end;margin-bottom:22px}
+.block-h h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:26px;line-height:1.15}
+.src{font-size:12.5px;color:var(--dim);margin-top:16px}
+
+/* chart */
+.chartrow{display:grid;grid-template-columns:1fr 1.2fr;gap:26px;align-items:stretch}
+.chart{padding:22px 22px 14px;border-radius:18px;background:rgba(4,12,9,.45);border:1px solid var(--line)}
+.chart h5,.tbl h5{font-family:var(--label);font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.bars{display:flex;align-items:flex-end;gap:16px;height:210px;padding:0 6px;border-bottom:1px solid var(--line)}
+.bars .bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bars .bar i{display:block;width:100%;max-width:54px;border-radius:10px 10px 3px 3px;background:linear-gradient(180deg,#84e64b,#2aae6e);box-shadow:0 0 22px rgba(30,214,60,.45);height:0;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.bars .bar.dim i{background:linear-gradient(180deg,#4fb341,#246439);box-shadow:none}
+.bars .bar b{font-family:var(--label);font-size:13px;margin-bottom:6px}
+.xl{display:flex;gap:16px;padding:8px 6px 0}
+.xl span{flex:1;text-align:center;font-family:var(--label);font-size:12px;color:var(--dim)}
+.tbl{padding:22px;border-radius:18px;background:rgba(4,12,9,.45);border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-family:var(--label);font-size:14px}
+th{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);text-align:right;padding:8px 6px;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+td{padding:11px 6px;border-top:1px solid var(--line);text-align:right}
+td.f{color:#3fcc7c;font-weight:700}
+tr.peak td{background:rgba(30,214,60,.12)}
+tr.peak td:first-child{border-radius:8px 0 0 8px}
+tr.peak td:last-child{border-radius:0 8px 8px 0}
+
+/* feature video rows */
+.feature{display:grid;grid-template-columns:250px 1fr;gap:34px;align-items:center}
+.phone{border-radius:26px;padding:8px;background:linear-gradient(160deg,#0f261b,#040c09);border:1px solid rgba(198,247,198,.25);box-shadow:0 26px 60px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.04) inset;position:relative}
+.phone img{border-radius:20px;width:100%;aspect-ratio:9/16;object-fit:cover}
+.phone .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(42,174,110,.92);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(42,174,110,.25),0 10px 30px rgba(0,0,0,.4)}
+.phone .play::after{content:"";border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.tagline{font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.quote{font-family:var(--title);font-weight:800;font-size:clamp(24px,2.7vw,34px);line-height:1.25;margin:10px 0 12px}
+.feature p.d{color:var(--muted);font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 16px}
+.kpis div{padding:16px;border-radius:16px;background:rgba(231,251,228,.05);border:1px solid var(--line)}
+.kpis div:first-child{background:linear-gradient(150deg,rgba(42,174,110,.4),rgba(84,225,43,.15));border-color:rgba(57,227,68,.55)}
+.kpis b{display:block;font-family:var(--display);font-weight:900;font-size:30px;line-height:1.1}
+.kpis span{font-size:12.5px;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools small{font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-right:4px}
+.tools .chip{font-size:12.5px;padding:7px 13px}
+
+/* social post frame */
+.post{border-radius:18px;background:linear-gradient(180deg,#f5fdf2,#e3fadf);padding:10px;box-shadow:0 22px 50px rgba(0,0,0,.45);color:#0f2617;transition:transform .35s}
+.post:hover{transform:translateY(-6px) rotate(-.4deg)}
+.post .ph{display:flex;align-items:center;gap:8px;padding:2px 4px 9px;font-family:var(--label);font-weight:700;font-size:12.5px}
+.post .av{width:24px;height:24px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 2px #fff,0 0 0 3px #32bc6e}
+.post .ph em{margin-left:auto;font-style:normal;letter-spacing:2px;color:#619164}
+.post img{border-radius:10px;width:100%;object-fit:cover;cursor:zoom-in}
+.post .pf{display:flex;gap:14px;padding:9px 4px 2px;font-size:15px;color:#4e7f54}
+.post .pf span:last-child{margin-left:auto}
+.post .cap{font-size:12.5px;color:#325236;padding:2px 4px 2px;font-family:var(--body)}
+
+/* pages (sub fanpages) */
+.pages{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pg h4{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:19px;line-height:1.2;margin:16px 0 4px}
+.pg .tg{font-family:var(--label);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.pg p{font-size:13.5px;color:var(--muted);margin:6px 0 10px}
+.pg .nums{display:flex;flex-direction:column;gap:6px}
+.pg .nums div{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:6px;font-size:12.5px;color:var(--muted)}
+.pg .nums b{font-family:var(--display);font-weight:900;font-size:19px;color:var(--ink)}
+
+/* evidence gallery */
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.shot-card{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 18px 44px rgba(0,0,0,.4);position:relative;cursor:zoom-in;transition:transform .3s}
+.shot-card:hover{transform:translateY(-5px)}
+.shot-card img{width:100%;height:100%;object-fit:cover;object-position:top}
+.fig{display:flex;flex-direction:column;gap:10px}
+.fig figcaption{font-size:13px;color:var(--muted)}
+.s6{grid-column:span 6}.s4{grid-column:span 4}.s3{grid-column:span 3}.s8{grid-column:span 8}.s5{grid-column:span 5}.s7{grid-column:span 7}.s12{grid-column:span 12}
+
+/* BACTE workstreams */
+.streams{display:grid;gap:26px;margin-top:26px}
+.stream{display:grid;grid-template-columns:330px 1fr;gap:30px;padding:34px 34px 34px 60px}
+.stream .idx{font-family:var(--display);font-weight:900;font-size:64px;line-height:.9;color:transparent;-webkit-text-stroke:1.5px rgba(88,229,71,.8)}
+.stream h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:26px;line-height:1.15;margin:10px 0 12px}
+.ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.ul li{position:relative;padding-left:22px;color:var(--muted);font-size:14.5px}
+.ul li::before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:3px;background:linear-gradient(135deg,var(--amber),var(--red2));transform:rotate(45deg)}
+.ul li b{color:var(--ink);font-weight:600}
+.resbox{margin-top:16px;padding:16px 18px;border-radius:16px;background:linear-gradient(150deg,rgba(42,174,110,.3),rgba(84,225,43,.12));border:1px solid rgba(57,227,68,.45)}
+.resbox small{font-family:var(--label);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:11px;color:var(--amber)}
+.resbox p{font-size:14.5px;margin-top:4px}
+.qr{display:flex;gap:16px;align-items:center;margin-top:16px;padding:14px;border-radius:16px;background:rgba(231,251,228,.06);border:1px solid var(--line)}
+.qr img{width:104px;height:104px;border-radius:10px;background:#fff;padding:6px}
+.qr{transition:border-color .2s,transform .2s}a.qr:hover{border-color:var(--red2);transform:translateY(-2px)}
+.qr b{font-family:var(--title);font-weight:800;font-size:16px}
+.qr span{display:block;font-size:13px;color:var(--muted)}
+
+/* personal */
+.pers{display:grid;grid-template-columns:1fr;gap:26px;margin-top:26px}
+.prow{display:grid;grid-template-columns:400px 1fr;gap:34px;align-items:center;padding:30px 30px 30px 56px}
+.prow.rev{grid-template-columns:1fr 400px}
+.prow h3{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:28px;line-height:1.15;margin:10px 0}
+.prow p{color:var(--muted);font-size:15px}
+.duo{display:flex;gap:16px;justify-content:center}
+.duo .phone{width:180px}
+.duo .phone img{aspect-ratio:360/780}
+
+/* contact */
+.contact{padding:120px 0 80px}
+.cbox{border-radius:34px;padding:80px 50px;text-align:center;position:relative;overflow:hidden;background:var(--grad);box-shadow:0 40px 100px rgba(42,174,110,.4)}
+.cbox::before{content:"";position:absolute;inset:16px;border-radius:24px;border:1px solid rgba(236,251,229,.38);background:linear-gradient(180deg,rgba(255,255,255,.18),transparent 45%);pointer-events:none}
+.cbox h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(46px,8vw,112px);line-height:1;letter-spacing:-.02em;text-shadow:0 0 40px rgba(210,246,189,.5),0 6px 0 rgba(12,84,55,.35);margin:14px 0 18px}
+.cbox p{font-size:17px;color:#ecfce7;max-width:560px;margin:0 auto 30px}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:880px;margin:0 auto;position:relative;z-index:1}
+.cgrid a,.cgrid div{padding:20px;border-radius:18px;background:rgba(7,35,25,.3);border:1px solid rgba(223,249,216,.35);transition:background .2s,transform .2s;display:block}
+.cgrid a:hover{background:rgba(7,35,25,.5);transform:translateY(-3px)}
+.cgrid small{display:block;font-family:var(--label);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#cff7c7}
+.cgrid b{font-family:var(--title);font-weight:800;font-size:18px;word-break:break-word}
+footer{padding:30px 0 40px;text-align:center;font-family:var(--label);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+
+/* ---------- PDF-style touches: vertical stripes, dimmed index, corner tags ---------- */
+.stripes{position:fixed;inset:0;pointer-events:none;z-index:0;background:var(--stripes);
+  -webkit-mask-image:linear-gradient(90deg,#000 0 18%,transparent 36% 64%,#000 82%);mask-image:linear-gradient(90deg,#000 0 18%,transparent 36% 64%,#000 82%)}
+.toc-sec{padding:120px 0 40px}
+.toc-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;align-items:center}
+.toc-side small{display:block;font-family:var(--label);font-size:12px;letter-spacing:.06em;color:var(--dim);line-height:1.5}
+.toc-side b{display:block;font-family:var(--title);font-weight:700;font-size:17px;letter-spacing:.04em;text-transform:uppercase;margin-top:18px}
+.toc-side p{color:var(--muted);font-size:14.5px;max-width:300px;margin-top:10px}
+.toc{display:flex;flex-direction:column;align-items:flex-end}
+.toc a{font-family:var(--title);font-weight:800;font-size:clamp(34px,5vw,70px);line-height:1.14;letter-spacing:-.01em;color:#22342a;transition:color .3s,transform .3s;display:flex;align-items:baseline;gap:12px}
+.toc a i{order:2;align-self:flex-start;margin-top:.55em;width:28px;font-style:normal;font-family:var(--label);font-weight:600;font-size:14px;letter-spacing:.1em;color:#3d5a49;transition:color .3s}
+.toc a.on,.toc a:hover{color:var(--ink)}
+.toc a.on i,.toc a:hover i{color:var(--amber)}
+.toc:hover a.on:not(:hover){color:#22342a}.toc:hover a.on:not(:hover) i{color:#3d5a49}
+.toc a:hover{transform:translateX(-8px)}
+.chapnav{display:flex;justify-content:flex-end;gap:8px 28px;flex-wrap:wrap;margin-bottom:22px}
+.chapnav a{font-family:var(--title);font-weight:800;font-size:clamp(18px,2vw,26px);color:#2a4033;transition:color .25s;position:relative}
+.chapnav a:hover{color:var(--muted)}
+.chapnav a.on{color:var(--ink)}
+.chapnav a.on::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--red2),var(--amber))}
+.plate .cat{position:absolute;top:40px;right:50px;text-align:right;font-family:var(--label);font-weight:500;font-size:13px;line-height:1.45;color:rgba(4,44,26,.78);z-index:1}
+.plate .cat b{display:block;font-weight:700;color:#03301b}
+
+
+/* video links */
+a.phone.vid{display:block;cursor:pointer;transition:transform .3s,box-shadow .3s}
+a.phone.vid:hover{transform:translateY(-6px);box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 2px var(--red2)}
+a.phone.vid img{cursor:pointer}
+a.phone.vid .play{transition:transform .3s}
+a.phone.vid:hover .play{transform:scale(1.12)}
+.phone .watch{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-family:var(--label);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:999px;background:rgba(3,20,12,.75);border:1px solid var(--line);white-space:nowrap;backdrop-filter:blur(6px)}
+.golink{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-family:var(--label);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:11px 18px;border-radius:12px;background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;box-shadow:0 8px 24px rgba(31,157,92,.35);transition:transform .2s}
+.golink:hover{transform:translateY(-2px)}
+.golink.sm{font-size:11.5px;padding:9px 14px;margin-top:12px}
+.src a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.src a:hover{color:var(--ink)}
+
+
+/* KPI highlight month */
+.block-h .sub{color:var(--muted);font-size:15px;margin-top:6px}
+.bars{margin-top:34px}
+.bars .bar{position:relative}
+.bars .bar.peak i{background:linear-gradient(180deg,#d9f27a,#1f9d5c);box-shadow:0 0 30px rgba(140,230,90,.6)}
+.bars .bar .flag{position:absolute;top:-30px;left:50%;transform:translateX(-50%);white-space:nowrap;font-style:normal;font-family:var(--label);font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--amber);color:#05301b;box-shadow:0 6px 18px rgba(200,236,110,.35)}
+.spot{display:grid;grid-template-columns:200px 1fr;gap:26px;align-items:center;margin-top:22px;padding:24px 28px;border-radius:20px;background:linear-gradient(130deg,rgba(31,157,92,.32),rgba(200,236,110,.12));border:1px solid rgba(180,235,150,.45)}
+.spot-k small{display:block;font-family:var(--label);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+.spot-k b{display:block;font-family:var(--display);font-weight:900;font-size:64px;line-height:1}
+.spot-k span{font-size:13.5px;color:var(--muted)}
+.spot-b p{margin-top:8px;font-size:15px;color:var(--ink)}
+.spot-b p b{color:var(--amber)}
+
+
+/* reels with me on camera */
+.roles{display:flex;gap:8px;flex-wrap:wrap}
+.roles .chip{font-size:12.5px;padding:7px 13px}
+.me-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:24px}
+.me-card .phone{padding:6px;border-radius:22px}
+.me-card .phone img{border-radius:17px}
+.me-card .play{width:46px;height:46px;margin:0;left:16px;top:auto;bottom:16px;box-shadow:0 0 0 6px rgba(31,157,92,.25),0 8px 20px rgba(0,0,0,.4)}
+.me-card .play::after{border-left-width:14px;border-top-width:9px;border-bottom-width:9px;margin-left:4px}
+.phone .dur{position:absolute;right:16px;top:16px;font-family:var(--label);font-weight:700;font-size:11.5px;padding:4px 9px;border-radius:8px;background:rgba(3,20,12,.7);border:1px solid var(--line)}
+.me-card h4{font-family:var(--title);font-weight:800;font-size:16.5px;line-height:1.3;margin:16px 0 6px}
+.me-card p{font-size:13.5px;color:var(--muted)}
+.me-card .more{margin-top:10px;font-size:12px}
+.me-card .more:hover i{transform:translateX(4px)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mega,.marquee .track,.bokeh i{animation:none}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(3,9,7,.92);display:none;align-items:center;justify-content:center;padding:40px;cursor:zoom-out;backdrop-filter:blur(6px)}
+.lb.open{display:flex}
+.lb img{max-width:min(1100px,100%);max-height:88vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb button{position:absolute;top:22px;right:26px;background:rgba(231,251,228,.12);border:1px solid var(--line);color:#fff;width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:1fr 300px}
+  .hero-grid .stats{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:stretch;text-align:left}
+  .stat{min-width:0;flex:1;border-bottom:0;border-right:1px solid var(--line);padding:16px 18px}
+  .portrait{height:440px;margin-top:-120px}.portrait img{height:420px}.ring{width:280px;height:280px}
+  .steps,.bignums,.pages{grid-template-columns:repeat(2,1fr)}
+  .stream{grid-template-columns:1fr}
+  .prow,.prow.rev{grid-template-columns:1fr}
+  .me-grid{grid-template-columns:repeat(2,1fr)}
+  .prow>.post,.prow>.duo{max-width:440px;width:100%;margin:0 auto}
+  .s5 .bn{padding:16px 14px}.s5 .bn b{font-size:32px}
+}
+@media (max-width:760px){
+  .wrap{padding:0 18px}
+  .nav ul li:not(:last-child):not(.lg){display:none}
+  .nav ul{gap:12px}
+  .brand span{display:none}.brand{white-space:nowrap}
+  .nav .btn{padding:9px 13px;font-size:11px;letter-spacing:.08em}
+  .lang button{padding:5px 9px;font-size:11px}
+  section{padding:80px 0}
+  .hero{padding-top:90px}
+  .mega{margin-top:30px}
+  .hero-grid{grid-template-columns:1fr}
+  .portrait{order:-1;height:380px;margin-top:-50px}.portrait img{height:370px}.ring{width:250px;height:250px;top:30px}
+  .hero-grid .stats{flex-wrap:wrap}
+  .stat{padding:12px 10px}.stat b{font-size:34px}.stat span{font-size:10.5px}
+  .skills,.pgrid,.chartrow,.feature,.edu{grid-template-columns:1fr}
+  .feature .phone{max-width:240px;margin:0 auto}
+  .meta{grid-template-columns:1fr 1fr}
+  .meta div:nth-child(2){border-right:0}
+  .meta div:nth-child(-n+2){border-bottom:1px solid rgba(223,249,216,.2)}
+  .plate{padding:40px 24px}
+  .steps,.bignums,.kpis{grid-template-columns:1fr 1fr}
+  .bn b{font-size:34px}
+  .pages{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery>*{grid-column:span 2 !important}
+  .glass.bar,.block,.stream,.prow,.skillbox{padding:24px 20px 24px 40px}
+  .glass.bar::before{left:14px;width:5px}
+  .cgrid{grid-template-columns:1fr}
+  .cbox{padding:56px 22px}
+  .duo .phone{width:46%}
+  .bars{gap:8px}.xl{gap:8px}
+  .spot{grid-template-columns:1fr;gap:12px;padding:20px}
+  .me-grid{gap:14px}.me-card h4{font-size:14.5px}.me-card p{font-size:12.5px}.me-card .play{width:38px;height:38px;left:12px;bottom:12px}
+  .tbl{padding:16px 12px;overflow-x:auto}
+  table{font-size:12.5px}th{letter-spacing:.04em;font-size:10px;padding:6px 4px}td{padding:9px 4px}
+  .bars .bar .flag{font-size:9.5px;padding:4px 7px}
+  .toc-grid{grid-template-columns:1fr;gap:26px}
+  .toc{align-items:flex-start}
+  .toc a{font-size:34px}
+  .chapnav{justify-content:flex-start;gap:6px 18px}
+  .plate .cat{position:static;text-align:left;margin-bottom:12px;color:rgba(240,255,244,.85)}.plate .cat b{color:#fff}
+  .stripes{-webkit-mask-image:none;mask-image:none;opacity:.5}
+  .bignums[style],.kpis[style]{grid-template-columns:1fr 1fr !important}
+  .bignums[style]>:last-child:nth-child(odd),.kpis[style]>:last-child:nth-child(odd){grid-column:span 2}
+  .bn,.kpis div,.steps>*,.pages>*,.prow>*,.stream>*{min-width:0}
+  .kpis b{font-size:26px}
+  .bn b{overflow-wrap:anywhere}
+}
+</style>
+</head>
+<body>
+
+<div class="stripes" aria-hidden="true"></div>
+<div class="bokeh" aria-hidden="true" id="bokeh"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><i class="dot"></i>KIM HẰNG <span>/ PORTFOLIO</span></a>
+    <ul>
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#du-an">Dự án</a></li>
+      <li><a href="#bacte">Ads</a></li>
+      <li class="lg"><div class="lang" role="group" aria-label="Ngôn ngữ / Language"><button type="button" data-l="vi" class="on">VI</button><button type="button" data-l="en">EN</button></div></li>
+      <li><a class="btn" href="#lien-he">Liên hệ</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <div class="label rv"><i class="dot"></i>Content Marketing · Digital Marketing</div>
+    <h1 class="mega" aria-label="Portfolio">Portfolio</h1>
+
+    <div class="hero-grid">
+      <div class="rv">
+        <div class="hello">Xin chào, mình là</div>
+        <div class="name">Trần Thị<br>Kim Hằng</div>
+        <div class="role">Content Marketing · Video ngắn · Ads</div>
+        <p class="intro">Có 2 năm kinh nghiệm trong lĩnh vực Digital Marketing: viết content, edit video, xây kênh và Facebook Ads. Sử dụng các công cụ Canva, CapCut, WordPress, Figma; đã tốt nghiệp đại học chuyên ngành Quản trị thương mại điện tử. Định hướng phát triển lâu dài trong lĩnh vực Marketing.</p>
+        <div class="mini-h">Công cụ chính</div>
+        <div class="toolline">Canva<em>/</em>CapCut<em>/</em>Facebook Ads<em>/</em>ChatGPT<em>/</em>Claude<em>/</em>Flow</div>
+        <div class="mini-h">Liên hệ</div>
+        <div class="contact-mini">
+          <a href="tel:0326027290">0326 027 290</a>
+          <a href="mailto:hangt88848@gmail.com">hangt88848@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="portrait">
+        <div class="ring"></div>
+        <img src="assets/portrait-cutout.png" alt="Ảnh chân dung Kim Hằng">
+      </div>
+
+      <div class="stats rv">
+        <div class="stat"><b data-count="5" data-suffix="+">5+</b><span>Kênh MXH đã vận hành</span></div>
+        <div class="stat"><b data-count="70" data-suffix="K">70K</b><span>Lượt xem reel viral</span></div>
+        <div class="stat"><b data-count="300" data-suffix="+">300+</b><span>Video content đã sản xuất</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="mq">
+  <span>Content Marketing</span><span>Video Reels</span><span>Xây kênh TikTok</span><span>Facebook Ads</span><span>AI Video</span><span>Canva Design</span><span>Copywriting</span><span>Chatbot</span>
+</div></div>
+
+<!-- ================= INDEX (dimmed list) ================= -->
+<section class="toc-sec" id="muc-luc">
+  <div class="wrap toc-grid">
+    <div class="toc-side rv">
+      <small>content marketing<br>digital marketing</small>
+      <b>Trần Thị Kim Hằng</b>
+      <p>4 dự án thật, có số liệu và ảnh chụp kết quả. Bấm vào từng mục để đi tới phần đó.</p>
+    </div>
+    <nav class="toc rv" aria-label="Mục lục">
+      <a href="#gioi-thieu" class="on"><i>—</i>Giới thiệu</a>
+      <a href="#spencil"><i>01</i>Spencil</a>
+      <a href="#abi"><i>02</i>ABI House</a>
+      <a href="#bacte"><i>03</i>BACTE</a>
+      <a href="#ca-nhan"><i>04</i>Dự án cá nhân</a>
+      <a href="#lien-he"><i>—</i>Liên hệ</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ================= ABOUT / SKILLS ================= -->
+<section id="gioi-thieu">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <div class="label">01 — Giới thiệu</div>
+        <h2 class="sec-title">Kỹ năng <span class="o">&amp;</span><br>Công cụ</h2>
+      </div>
+      <p class="sec-note">Từ lên ý tưởng, viết kịch bản, tạo hình bằng AI đến dựng video và chạy quảng cáo: mình làm trọn một vòng nội dung và đo bằng số liệu.</p>
+    </div>
+
+    <div class="skills">
+      <div class="glass bar skillbox rv">
+        <h3>Công cụ làm nội dung</h3>
+        <p>Thiết kế ảnh, dựng video, quản lý web và chạy quảng cáo hằng ngày.</p>
+        <div class="chips">
+          <span class="chip hot">Canva</span><span class="chip hot">CapCut</span><span class="chip hot">Facebook Ads</span>
+          <span class="chip">WordPress</span><span class="chip">Figma</span><span class="chip">Shopify cơ bản</span>
+          <span class="chip">Google Sheets</span><span class="chip">TikTok Analytics</span><span class="chip">Meta Business Suite</span>
+          <span class="chip">Botcake (chatbot)</span>
+        </div>
+        <div class="mini-h" style="margin-top:22px">SEO</div>
+        <div class="chips"><span class="chip">Yoast</span><span class="chip">Keyword Planner</span><span class="chip">Search Console</span></div>
+      </div>
+      <div class="glass bar skillbox rv">
+        <h3>AI tạo hình &amp; video</h3>
+        <p>Dùng AI để ra ý tưởng nhanh, tạo hình ảnh, giọng đọc và chuyển động cho video.</p>
+        <div class="chips">
+          <span class="chip hot">ChatGPT</span><span class="chip hot">Claude</span><span class="chip hot">Flow</span><span class="chip hot">Magnific</span>
+          <span class="chip">Google AI Studio (giọng đọc)</span>
+        </div>
+        <div class="mini-h" style="margin-top:22px">Thế mạnh</div>
+        <div class="chips"><span class="chip">Viết kịch bản Hook → CTA</span><span class="chip">Bắt trend Douyin/TikTok</span><span class="chip">Đọc số liệu &amp; tối ưu</span><span class="chip">Đứng trước ống kính, tự quay &amp; dẫn</span></div>
+      </div>
+    </div>
+
+    <div class="edu">
+      <div class="glass bar rv"><b>2 năm</b><span>kinh nghiệm Digital Marketing: content, video, xây kênh, Ads</span></div>
+      <div class="glass bar rv"><b>6 dự án</b><span>nội thất, nông nghiệp, giáo dục, làm đẹp, TikTok Shop</span></div>
+      <div class="glass bar rv"><b>Cử nhân</b><span>Quản trị thương mại điện tử</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECT OVERVIEW ================= -->
+<section id="du-an" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <div class="label">02 — Dự án nổi bật</div>
+        <h2 class="sec-title">Dự án <span class="o">đã làm</span></h2>
+      </div>
+      <p class="sec-note">Bấm vào từng dự án để xem bối cảnh, việc mình làm, kết quả và ảnh chụp số liệu thật.</p>
+    </div>
+
+    <div class="pgrid">
+      <a class="pcard rv" href="#spencil">
+        <span class="num">01</span>
+        <div class="shot"><div class="collage">
+          <img src="assets/spencil-vn-cover.jpg" alt="" style="width:150px;height:200px;margin-top:22px">
+          <img src="assets/top-nails.jpg" alt="" style="width:160px;height:230px">
+          <img src="assets/furniture-cover.jpg" alt="" style="width:150px;height:200px;margin-top:22px">
+        </div></div>
+        <div class="body">
+          <div class="label">Spencil · Digital Marketing</div>
+          <h3>Spencil · 4 fanpage</h3>
+          <p>Vượt KPI +1.000 follower (đạt 2.8K), reels tăng 14 → 110/tháng. Kèm Spencil Việt Nam, Spencil Marketing, Spencil Furniture.</p>
+          <span class="more">Xem dự án <i>→</i></span>
+        </div>
+      </a>
+      <a class="pcard rv" href="#abi">
+        <span class="num">02</span>
+        <div class="shot"><div class="collage">
+          <img src="assets/abi-reels.jpg" alt="" style="width:380px;height:300px;object-position:top">
+        </div></div>
+        <div class="body">
+          <div class="label">Freelancer · Facebook, TikTok</div>
+          <h3>ABI HOUSE</h3>
+          <p>Phát triển kênh Facebook, TikTok cho đơn vị thiết kế nội thất, ngoại thất nhà phố, biệt thự, quán ăn.</p>
+          <span class="more">Xem dự án <i>→</i></span>
+        </div>
+      </a>
+      <a class="pcard rv" href="#bacte">
+        <span class="num">03</span>
+        <div class="shot"><div class="collage">
+          <img src="assets/bacte-than-thu.jpg" alt="" style="width:170px;height:170px;margin-top:30px">
+          <img src="assets/bacte-98.jpg" alt="" style="width:165px;height:250px;object-position:top">
+          <img src="assets/bacte-dashboard.jpg" alt="" style="width:170px;height:190px;margin-top:30px;object-position:top">
+        </div></div>
+        <div class="body">
+          <div class="label">Content · Ads · 3 tháng</div>
+          <h3>BACTE</h3>
+          <p>Công ty phân bón sinh học: xây kênh TikTok, Facebook, content marketing và Facebook Ads — 300+ video, doanh thu Ads trên 300 triệu.</p>
+          <span class="more">Xem dự án <i>→</i></span>
+        </div>
+      </a>
+      <a class="pcard rv" href="#ca-nhan">
+        <span class="num">04</span>
+        <div class="shot"><div class="collage">
+          <img src="assets/ybox.jpg" alt="" style="width:180px;height:180px;margin-top:30px">
+          <img src="assets/affiliate-profile.jpg" alt="" style="width:125px;height:260px;object-position:top">
+          <img src="assets/affiliate-data.jpg" alt="" style="width:125px;height:240px;margin-top:20px;object-position:top">
+        </div></div>
+        <div class="body">
+          <div class="label">Cá nhân · YBOX · TikTok</div>
+          <h3>Dự án cá nhân khác</h3>
+          <p>Content tuyển dụng cho YBOX, kênh TikTok skincare “Học cách đẹp” và video review TikTok Affiliate.</p>
+          <span class="more">Xem dự án <i>→</i></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 SPENCIL ================= -->
+<section class="chapter" id="spencil">
+  <div class="wrap">
+    <div class="chapnav rv"><a href="#spencil" class="on">Spencil</a><a href="#abi">ABI House</a><a href="#bacte">BACTE</a><a href="#ca-nhan">Cá nhân</a></div>
+    <div class="plate rv">
+      <div class="cat">content &amp; video marketing<b>Facebook Reels</b></div>
+      <span class="k">01</span>
+      <div class="label">Thiết kế nội thất 3D cho salon, nhà hàng, cafe</div>
+      <h2>Vượt KPI +1.000 follower cho fanpage Spencil</h2>
+      <p>Spencil thiết kế nội thất 3D cho tiệm nail, nhà hàng, cafe tại Mỹ và Việt Nam. Mình phụ trách nội dung video cho fanpage Spencil, thiết kế ảnh bìa và edit video reels cho Spencil Việt Nam, quản lý fanpage Spencil Marketing, đồng thời xây dựng từ đầu fanpage Spencil Furniture.</p>
+      <div class="meta">
+        <div><small>Vai trò</small><b>Content &amp; Video Marketing</b></div>
+        <div><small>Thời gian</small><b>Từ tháng 7</b></div>
+        <div><small>Kênh</small><b>Facebook Reels</b></div>
+        <div><small>Kết quả nổi bật</small><b>+2.8K follower mới</b></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h4>Bối cảnh</h4><p>Spencil thiết kế 3D và thi công tiệm nail, nhà hàng, cafe tại Mỹ. Cần video đều đặn để thu hút chủ tiệm.</p></div>
+      <div class="step rv"><div class="n">02</div><h4>Mục tiêu</h4><p>KPI tăng 1.000 follower cho fanpage, kéo chủ tiệm comment, inbox để được tư vấn.</p></div>
+      <div class="step rv"><div class="n">03</div><h4>Mình đã làm</h4><p>Tăng từ 14 lên 110 reels/tháng, chuyển hẳn sang video ngắn. Làm bằng ChatGPT, Flow, Magnific, Claude, CapCut.</p></div>
+      <div class="step win rv"><div class="n">04</div><h4>Kết quả</h4><p>+2.814 follower mới từ tháng 7, đạt 281% KPI. Tháng 10 tăng gấp 7 lần tháng 7.</p></div>
+    </div>
+
+    <div class="glass bar block rv">
+      <div class="block-h">
+        <div><div class="label">Tăng trưởng theo tháng · Fanpage Spencil</div><h3>KPI +1.000 follower: đạt 2.814 follower mới</h3><p class="sub">Tháng 10 là tháng bùng nổ nhờ chiến dịch đổi chiến lược nội dung.</p></div>
+      </div>
+      <div class="bignums" style="margin-top:0">
+        <div class="bn hl"><b data-count="2814" data-sep="1">2.814</b><span>follower mới từ tháng 7 đến 15/11</span></div>
+        <div class="bn"><b data-count="281" data-suffix="%">281%</b><span>KPI 1.000 follower đã đạt</span></div>
+        <div class="bn"><b>×8</b><span>số reels mỗi tháng (14 → 110)</span></div>
+        <div class="bn"><b>×3</b><span>lượt xem tháng 10 so với tháng 8</span></div>
+      </div>
+      <div class="chartrow" style="margin-top:22px">
+        <div class="chart">
+          <h5>Follower mới mỗi tháng</h5>
+          <div class="bars" id="bars">
+            <div class="bar"><b>154</b><i data-h="13.7"></i></div>
+            <div class="bar"><b>183</b><i data-h="16.2"></i></div>
+            <div class="bar"><b>296</b><i data-h="26.3"></i></div>
+            <div class="bar peak"><em class="flag">Đổi chiến lược</em><b>1.127</b><i data-h="100"></i></div>
+            <div class="bar dim"><b>1.054</b><i data-h="93.5"></i></div>
+          </div>
+          <div class="xl"><span>T7</span><span>T8</span><span>T9</span><span>T10</span><span>T11*</span></div>
+          <div class="src" style="margin-top:10px">* Tháng 11 tính đến ngày 15</div>
+        </div>
+        <div class="tbl">
+          <h5>Video đăng &amp; kết quả theo tháng</h5>
+          <table>
+            <thead><tr><th>Tháng</th><th>Reels</th><th>Bài khác</th><th>Follower mới</th><th>Lượt xem</th></tr></thead>
+            <tbody>
+              <tr><td>T7</td><td>14</td><td>9</td><td class="f">154</td><td>210K</td></tr>
+              <tr><td>T8</td><td>13</td><td>7</td><td class="f">183 (+19%)</td><td>202K</td></tr>
+              <tr><td>T9</td><td>65</td><td>5</td><td class="f">296 (+62%)</td><td>316K</td></tr>
+              <tr class="peak"><td>T10</td><td>110</td><td>2</td><td class="f">1.127 (+281%)</td><td>626K</td></tr>
+              <tr><td>T11*</td><td>59</td><td>0</td><td class="f">1.054</td><td>570K</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="spot">
+        <div class="spot-k"><small>Tháng nổi bật</small><b>T10</b><span>×7 follower so với T7</span></div>
+        <div class="spot-b">
+          <div class="tagline">★ Chiến dịch đổi chiến lược</div>
+          <p>Đổi cách làm nội dung: chuyển hẳn sang video ngắn, tăng từ 13 lên 110 reels/tháng, tạo hình bằng AI để ra video nhanh hơn. Kết quả tháng 10: <b>1.127 follower mới</b> (+281% so với T9) và <b>626K lượt xem</b>, gấp 3 lần tháng 8.</p>
+        </div>
+      </div>
+      <div class="src">Nguồn: Meta Business Suite – Thông tin chi tiết page Spencil (1/7 – 15/11/2026). Reels và bài khác chỉ tính bài đăng trên Facebook.</div>
+    </div>
+
+    <!-- featured videos -->
+    <div class="glass bar block rv">
+      <div class="feature">
+        <a class="phone vid" href="https://www.facebook.com/reel/1645794633551778" target="_blank" rel="noopener" title="Xem video trên Facebook"><img src="assets/top-nails.jpg" alt="Reel 1 quầy lễ tân 10 phong cách"><span class="play"></span><span class="watch">Xem video ↗</span></a>
+        <div>
+          <div class="tagline">★ Video viral nhất · Page Spencil · 13/10/2026</div>
+          <div class="quote">“1 quầy lễ tân, 10 phong cách. Bạn chọn số mấy?”</div>
+          <p class="d">Tự tạo toàn bộ hình ảnh bằng ChatGPT và edit video bằng CapCut. Video đặt câu hỏi, mời khách comment số mẫu quầy lễ tân yêu thích để Spencil lên ý tưởng decor riêng cho tiệm.</p>
+          <div class="kpis"><div><b data-count="70" data-suffix="K">70K</b><span>lượt xem</span></div><div><b>472</b><span>cảm xúc</span></div><div><b>49</b><span>chia sẻ</span></div><div><b>13</b><span>bình luận</span></div></div>
+          <div class="tools"><small>Công cụ</small><span class="chip">ChatGPT · tạo ảnh</span><span class="chip">CapCut · edit video</span></div>
+          <a class="golink" href="https://www.facebook.com/reel/1645794633551778" target="_blank" rel="noopener">▶ Xem video trên Facebook</a>
+          <div class="src">Nguồn: <a href="https://www.facebook.com/reel/1645794633551778" target="_blank" rel="noopener">facebook.com/reel/1645794633551778</a> (số liệu công khai, 11/11/2026)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass bar block rv">
+      <div class="feature">
+        <a class="phone vid" href="https://www.facebook.com/reel/2993213674410888" target="_blank" rel="noopener" title="Xem video trên Facebook"><img src="assets/video-ai-thumb.jpg" alt="Video AI 5 điều cần nắm trước khi làm tiệm"><span class="play"></span><span class="watch">Xem video ↗</span></a>
+        <div>
+          <div class="tagline">★ Video AI · Page Spencil · 2/11/2026</div>
+          <div class="quote">“Có giống hình tôi đưa đâu?!”: 5 điều cần nắm trước khi làm tiệm</div>
+          <p class="d">Tự lên content và dựng video 1:26 bằng Flow kết hợp Claude. Mở đầu bằng nỗi đau của chủ tiệm khi tiệm làm xong không giống thiết kế, sau đó đưa ra 5 điều cần nắm trước khi thi công và kêu gọi inbox Spencil.</p>
+          <div class="kpis"><div><b data-count="16" data-suffix="K">16K</b><span>lượt xem</span></div><div><b>55</b><span>cảm xúc</span></div><div><b>1:26</b><span>thời lượng</span></div><div><b>1</b><span>bình luận</span></div></div>
+          <div class="tools"><small>Công cụ</small><span class="chip">Flow · dựng video AI</span><span class="chip">Claude · content &amp; kịch bản</span></div>
+          <a class="golink" href="https://www.facebook.com/reel/2993213674410888" target="_blank" rel="noopener">▶ Xem video trên Facebook</a>
+          <div class="src">Nguồn: <a href="https://www.facebook.com/reel/2993213674410888" target="_blank" rel="noopener">facebook.com/reel/2993213674410888</a> (số liệu công khai, 11/11/2026)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- reels with me on camera -->
+    <div class="glass bar block rv">
+      <div class="block-h">
+        <div><div class="tagline">★ Mình đứng trước ống kính · Page Spencil</div><h3>Tự lên kịch bản, quay và edit</h3></div>
+        <div class="roles"><span class="chip hot">Kịch bản</span><span class="chip hot">Dẫn &amp; diễn</span><span class="chip hot">Quay</span><span class="chip hot">Edit</span></div>
+      </div>
+      <p style="color:var(--muted);max-width:820px;margin-top:-6px">Những reel có mặt mình: tự viết kịch bản, tự đứng trước ống kính dẫn chuyện, tự quay và dựng. Mỗi clip lấy một vấn đề thật của chủ tiệm nail để kể bằng ngôn ngữ gần gũi.</p>
+      <div class="me-grid">
+        <div class="me-card">
+          <a class="phone vid" href="https://www.facebook.com/reel/912227981961854" target="_blank" rel="noopener" title="Xem reel trên Facebook"><img src="assets/me-reel-1.jpg" alt="Kim Hằng dẫn reel: Từ mặt bằng thô đến tổ hợp làm đẹp đủ dịch vụ" loading="lazy"><span class="play"></span><span class="dur">1:06</span></a>
+          <h4>Từ mặt bằng thô đến tổ hợp làm đẹp đủ dịch vụ</h4>
+          <p>Kể hành trình một tiệm từ mặt bằng trống đến khi hoàn thiện, nhấn vào cách dẫn đường trải nghiệm khách.</p>
+          <a class="more" href="https://www.facebook.com/reel/912227981961854" target="_blank" rel="noopener">Xem reel <i>↗</i></a>
+        </div>
+        <div class="me-card">
+          <a class="phone vid" href="https://www.facebook.com/reel/1239941591606190" target="_blank" rel="noopener" title="Xem reel trên Facebook"><img src="assets/me-reel-2.jpg" alt="Kim Hằng dẫn reel: Đừng chốt layout trước khi xem clip này" loading="lazy"><span class="play"></span><span class="dur">1:06</span></a>
+          <h4>Đừng chốt layout trước khi xem clip này</h4>
+          <p>Phân tích đề bài khách hàng và lý do quyết định bỏ bớt 4 bàn manicure để tiệm vận hành trơn tru hơn.</p>
+          <a class="more" href="https://www.facebook.com/reel/1239941591606190" target="_blank" rel="noopener">Xem reel <i>↗</i></a>
+        </div>
+        <div class="me-card">
+          <a class="phone vid" href="https://www.facebook.com/reel/1587815712937419" target="_blank" rel="noopener" title="Xem reel trên Facebook"><img src="assets/me-reel-3.jpg" alt="Kim Hằng dẫn reel: Đừng cố lấp đầy mọi khoảng trống" loading="lazy"><span class="play"></span><span class="dur">0:58</span></a>
+          <h4>Đừng cố lấp đầy mọi khoảng trống</h4>
+          <p>Vì sao khoảng "thở" trong tiệm nail mới là thứ làm salon trông cao cấp và dễ chịu.</p>
+          <a class="more" href="https://www.facebook.com/reel/1587815712937419" target="_blank" rel="noopener">Xem reel <i>↗</i></a>
+        </div>
+        <div class="me-card">
+          <a class="phone vid" href="https://www.facebook.com/reel/4537401779869696" target="_blank" rel="noopener" title="Xem reel trên Facebook"><img src="assets/me-reel-4.jpg" alt="Kim Hằng dẫn reel: Remodel tiệm mà vẫn đón khách mỗi ngày" loading="lazy"><span class="play"></span><span class="dur">1:19</span></a>
+          <h4>Remodel tiệm mà vẫn đón khách mỗi ngày</h4>
+          <p>Thử thách Spencil chưa từng gặp: sửa tiệm khi tiệm vẫn phải mở cửa, và cách giải quyết.</p>
+          <a class="more" href="https://www.facebook.com/reel/4537401779869696" target="_blank" rel="noopener">Xem reel <i>↗</i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="glass bar block rv">
+      <div class="block-h"><div><div class="tagline">★ Video 3D chuyển động · Magnific</div><h3>Biến ảnh render 3D thành video chuyển động</h3></div></div>
+      <p style="color:var(--muted);max-width:820px">Lấy ảnh render 3D thiết kế tiệm, dùng Magnific tạo chuyển động camera để có video giới thiệu không gian sống động mà không cần quay thực tế.</p>
+      <div class="tools" style="margin-top:14px"><small>Công cụ</small><span class="chip">Magnific · tạo chuyển động</span><span class="chip">Render 3D</span></div>
+    </div>
+
+    <!-- 4 fanpages -->
+    <div class="block-h rv" style="margin-top:60px"><div><div class="label">4 fanpage mình phụ trách</div><h3 class="sec-title" style="font-size:clamp(30px,4vw,48px)">Mỗi page một vai trò</h3></div></div>
+    <div class="pages">
+      <div class="pg rv">
+        <div class="post"><div class="ph"><i class="av"></i>Spencil<em>···</em></div><img src="assets/top-nails.jpg" alt="Spencil" data-zoom style="aspect-ratio:4/5"><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div>
+        <h4>Spencil</h4><div class="tg">16K người theo dõi · 94% đề xuất</div>
+        <p>Bắt đầu làm video reels cho page từ tháng 7.</p>
+        <div class="nums"><div>Reel viral nhất<b>70K</b></div><div>10 reel gần nhất<b>10.7K</b></div><div>Trung bình/reel<b>~1.1K</b></div></div>
+        <a class="golink sm" href="https://www.facebook.com/spencilco/reels/" target="_blank" rel="noopener">▶ Xem reels của page</a>
+      </div>
+      <div class="pg rv">
+        <div class="post"><div class="ph"><i class="av"></i>Spencil Furniture<em>···</em></div><img src="assets/furniture-cover.jpg" alt="Spencil Furniture" data-zoom style="aspect-ratio:4/5"><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div>
+        <h4>Spencil Furniture</h4><div class="tg">Dựng từ con số 0</div>
+        <p>Xây dựng toàn bộ fanpage nội thất tiệm nail: nhận diện, nội dung, video reels.</p>
+        <div class="nums"><div>10 reel gần nhất<b>400+</b></div><div>Reel cao nhất<b>147</b></div><div>Reel đã đăng<b>10+</b></div></div>
+        <a class="golink sm" href="https://www.facebook.com/spencilfurniture/reels/" target="_blank" rel="noopener">▶ Xem reels của page</a>
+      </div>
+      <div class="pg rv">
+        <div class="post"><div class="ph"><i class="av"></i>Spencil Việt Nam<em>···</em></div><img src="assets/spencil-vn-cover.jpg" alt="Spencil Việt Nam" data-zoom style="aspect-ratio:4/5"><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div>
+        <h4>Spencil Việt Nam</h4><div class="tg">Ảnh bìa &amp; edit video reels</div>
+        <p>Làm lại 18 ảnh bìa reel theo tông ngà – đất nung của thương hiệu để page đồng bộ, chuyên nghiệp hơn.</p>
+        <div class="nums"><div>Video reels đã edit<b>34</b></div><div>Video cao nhất<b>30K</b></div><div>Tổng lượt xem<b>50K+</b></div></div>
+        <a class="golink sm" href="https://www.facebook.com/spencilvi/reels/" target="_blank" rel="noopener">▶ Xem reels của page</a>
+      </div>
+      <div class="pg rv">
+        <div class="post"><div class="ph"><i class="av"></i>Spencil Marketing<em>···</em></div><img src="assets/spencil-marketing-cover.jpg" alt="Spencil Marketing" data-zoom style="aspect-ratio:4/5"><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div>
+        <h4>Spencil Marketing</h4><div class="tg">Quản lý page agency marketing</div>
+        <p>Dịch vụ marketing cho tiệm nail, salon tóc, spa, nhà hàng: lên kế hoạch nội dung và đăng video reels.</p>
+        <div class="nums"><div>Video reels<b>69</b></div><div>Reel cao nhất<b>1.7K</b></div><div>Người theo dõi<b>318</b></div></div>
+        <a class="golink sm" href="https://www.facebook.com/spencilmarketingNail/reels/" target="_blank" rel="noopener">▶ Xem reels của page</a>
+      </div>
+    </div>
+    <div class="src rv">Nguồn: mục Reels của facebook.com/spencilco, /spencilfurniture, /spencilvi, /spencilmarketingNail (số liệu công khai, 11/2026)</div>
+
+    <div class="block-h rv" style="margin-top:60px"><div><div class="label">Dẫn chứng</div><h3 class="sec-title" style="font-size:clamp(30px,4vw,48px)">Ảnh chụp từ Facebook (11/2026)</h3></div></div>
+    <div class="gallery">
+      <figure class="fig s6 rv"><div class="shot-card"><img src="assets/fb-reel-viral.jpg" alt="Reel viral" data-zoom></div><figcaption>Reel viral: 472 cảm xúc · 13 bình luận · 70K lượt xem</figcaption></figure>
+      <figure class="fig s6 rv"><div class="shot-card"><img src="assets/fb-reel-ai.jpg" alt="Video AI" data-zoom></div><figcaption>Video AI (Flow + Claude): 55 cảm xúc · 1 bình luận · 16K lượt xem</figcaption></figure>
+      <figure class="fig s6 rv"><div class="shot-card"><img src="assets/spencil-reels-grid.jpg" alt="Mục Reels page Spencil" data-zoom></div><figcaption>Mục Reels page Spencil (16K người theo dõi), lượt xem từng reel</figcaption></figure>
+      <figure class="fig s6 rv"><div class="shot-card"><img src="assets/furniture-reels-grid.jpg" alt="Mục Reels page Spencil Furniture" data-zoom></div><figcaption>Mục Reels page Spencil Furniture, bộ reel theo nhận diện thương hiệu</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 ABI HOUSE ================= -->
+<section class="chapter" id="abi">
+  <div class="wrap">
+    <div class="chapnav rv"><a href="#spencil">Spencil</a><a href="#abi" class="on">ABI House</a><a href="#bacte">BACTE</a><a href="#ca-nhan">Cá nhân</a></div>
+    <div class="plate rv" style="background:linear-gradient(120deg,#06301e 0%,#0f6b48 40%,#23a06a 75%,#9fdc6a 100%)">
+      <div class="cat">social media · video<b>Facebook, TikTok</b></div>
+      <span class="k">02</span>
+      <div class="label">Nội thất · Ngoại thất nhà phố, biệt thự, quán ăn</div>
+      <h2>Phát triển kênh Facebook, TikTok cho ABI HOUSE</h2>
+      <p>ABI HOUSE thiết kế, thi công nội thất và ngoại thất nhà phố, biệt thự, quán ăn, cafe, văn phòng tại TP.HCM. Công việc freelancer: dựng toàn bộ kênh Facebook và TikTok.</p>
+      <div class="meta">
+        <div><small>Vai trò</small><b>Xây kênh &amp; dựng video</b></div>
+        <div><small>Hình thức</small><b>Freelancer</b></div>
+        <div><small>Kênh</small><b>Facebook, TikTok</b></div>
+        <div><small>Kết quả nổi bật</small><b>70K view video viral</b></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h4>Bối cảnh</h4><p>ABI HOUSE thiết kế, thi công nội ngoại thất nhà phố, biệt thự, quán ăn tại TP.HCM, cần kênh mạng xã hội từ đầu.</p></div>
+      <div class="step rv"><div class="n">02</div><h4>Mục tiêu</h4><p>Có kênh hoạt động đều, giới thiệu công trình đẹp và tạo khách hàng tiềm năng.</p></div>
+      <div class="step rv"><div class="n">03</div><h4>Mình đã làm</h4><p>Xây toàn bộ kênh Facebook, TikTok: định hướng nội dung, quay dựng reels công trình.</p></div>
+      <div class="step win rv"><div class="n">04</div><h4>Kết quả</h4><p>1.1K người theo dõi. Video viral nhất đạt 70K lượt xem.</p></div>
+    </div>
+
+    <div class="glass bar block rv">
+      <div class="gallery" style="align-items:center">
+        <div class="s7"><div class="shot-card"><img src="assets/abi-reels.jpg" alt="Mục Reels page ABI HOUSE" data-zoom></div></div>
+        <div class="s5">
+          <div class="label">Fanpage · 1.1K người theo dõi</div>
+          <h3 class="sec-title" style="font-size:clamp(30px,3.6vw,44px);margin:8px 0 10px">ABI HOUSE</h3>
+          <p style="color:var(--muted)">Xây dựng toàn bộ kênh: định hướng nội dung, video reels giới thiệu công trình.</p>
+          <div class="bignums" style="grid-template-columns:1fr 1fr 1fr">
+            <div class="bn hl"><b data-count="70" data-suffix="K">70K</b><span>view video viral nhất</span></div>
+            <div class="bn"><b>1.1K</b><span>người theo dõi page</span></div>
+            <div class="bn"><b>~230</b><span>view trung bình/reel</span></div>
+          </div>
+          <a class="golink" href="https://www.facebook.com/ctyxaydungabi/reels/" target="_blank" rel="noopener">▶ Xem reels ABI HOUSE</a>
+          <div class="src">Nguồn: <a href="https://www.facebook.com/ctyxaydungabi" target="_blank" rel="noopener">facebook.com/ctyxaydungabi</a>, mục Reels &amp; Video (số liệu công khai, 11/2026)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 BACTE ================= -->
+<section class="chapter" id="bacte">
+  <div class="wrap">
+    <div class="chapnav rv"><a href="#spencil">Spencil</a><a href="#abi">ABI House</a><a href="#bacte" class="on">BACTE</a><a href="#ca-nhan">Cá nhân</a></div>
+    <div class="plate rv" style="background:linear-gradient(120deg,#0a3320 0%,#1a7a3e 35%,#4bb04a 72%,#d6e36a 100%)">
+      <div class="cat">content · ads<b>TikTok, Facebook Ads</b></div>
+      <span class="k">03</span>
+      <div class="label">Công ty phân bón sinh học</div>
+      <h2>BACTE: xây kênh, content và Facebook Ads</h2>
+      <p>Ba mảng công việc trong 3 tháng tại BACTE: xây kênh organic TikTok, Facebook; content marketing (ảnh &amp; video); chạy và tối ưu Facebook Ads.</p>
+      <div class="meta">
+        <div><small>Vai trò</small><b>Content &amp; Ads</b></div>
+        <div><small>Thời gian</small><b>3 tháng</b></div>
+        <div><small>Kênh</small><b>TikTok, Facebook</b></div>
+        <div><small>Kết quả nổi bật</small><b>300+ video content</b></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h4>Bối cảnh</h4><p>BACTE là công ty phân bón sinh học, cần kênh organic và quảng cáo để tiếp cận nhà vườn.</p></div>
+      <div class="step rv"><div class="n">02</div><h4>Mục tiêu</h4><p>Xây kênh TikTok, Facebook, sản xuất content đều và chạy Facebook Ads hiệu quả.</p></div>
+      <div class="step rv"><div class="n">03</div><h4>Mình đã làm</h4><p>Research xu hướng, lên kế hoạch content đa kênh, dựng video, chạy và tối ưu Facebook Ads.</p></div>
+      <div class="step win rv"><div class="n">04</div><h4>Kết quả</h4><p>Hơn 300 video content sau 3 tháng, có nguồn lead tự nhiên ổn định từ fanpage.</p></div>
+    </div>
+
+    <div class="bignums">
+      <div class="bn hl rv"><b data-count="403">403</b><span>video đã sản xuất (dashboard cá nhân)</span></div>
+      <div class="bn rv"><b data-count="1517" data-sep="1">1.517</b><span>tổng lead</span></div>
+      <div class="bn rv"><b>323tr</b><span>doanh thu từ video</span></div>
+      <div class="bn rv"><b>1,4 tỷ</b><span>doanh thu toàn team Ads</span></div>
+    </div>
+
+    <div class="streams">
+      <!-- stream 1 -->
+      <div class="glass bar stream rv">
+        <div>
+          <div class="idx">01</div>
+          <h3>Xây kênh organic TikTok, Facebook</h3>
+          <ul class="ul">
+            <li>Research xu hướng và nội dung từ <b>Douyin, TikTok</b> và các nguồn tin ngành để xác định ngách nông nghiệp tiềm năng, phù hợp chiến lược sản phẩm.</li>
+            <li>Lập kế hoạch và triển khai content đa kênh, 1–2 bài mỗi ngày trên mỗi nền tảng, sản xuất bằng <b>Canva, CapCut</b>.</li>
+            <li>Theo dõi hiệu quả, tối ưu format và thông điệp theo từng nhóm khách hàng.</li>
+          </ul>
+          <div class="resbox"><small>Kết quả</small><p>Nguồn lead tự nhiên ổn định từ fanpage; fanpage tăng trưởng tốt, tương tác cao, đủ “độ khỏe” để chạy quảng cáo.</p></div>
+        </div>
+        <div class="gallery">
+          <div class="s6 shot-card"><img src="assets/bacte-tiktok-1.jpg" alt="Kênh TikTok bacte.active.thn" data-zoom></div>
+          <div class="s6 shot-card"><img src="assets/bacte-tiktok-2.jpg" alt="Kênh TikTok bacteactive" data-zoom></div>
+          <div class="s5 shot-card"><img src="assets/bacte-fb.jpg" alt="Fanpage BACTE" data-zoom></div>
+          <div class="s7 shot-card"><img src="assets/bacte-sheet.jpg" alt="Bảng kế hoạch Build kênh organic" data-zoom style="max-height:330px"></div>
+        </div>
+      </div>
+
+      <!-- stream 2 -->
+      <div class="glass bar stream rv">
+        <div>
+          <div class="idx">02</div>
+          <h3>Content marketing: ảnh &amp; video</h3>
+          <ul class="ul">
+            <li>Thiết kế bộ ảnh <b>listing Shopee, POSM</b> và nhiều ảnh sale bằng Canva.</li>
+            <li>Viết kịch bản video theo bố cục chuẩn: <b>Hook → nỗi đau khách hàng → giải pháp → USP → hướng dẫn dùng → CTA</b>.</li>
+            <li>Tạo giọng đọc AI (Google AI Studio), chọn source và dựng video trên CapCut.</li>
+          </ul>
+          <div class="resbox"><small>Kết quả</small><p>Hơn 300 video sau 3 tháng. Doanh thu chạy Ads từ các video đạt hơn 300 triệu, nhiều video win với câu hook mới.</p></div>
+          <a class="qr" href="https://get-qr.com/r9O6Vj" target="_blank" rel="noopener"><img src="assets/bacte-qr.png" alt="QR link Drive video win"><div><b>Quét hoặc bấm xem video win ↗</b><span>Link Drive một số video quảng cáo thắng</span></div></a>
+        </div>
+        <div class="gallery">
+          <div class="s5"><div class="post"><div class="ph"><i class="av"></i>bacte.vn<em>···</em></div><img src="assets/bacte-than-thu.jpg" alt="Ảnh listing Thán thư nấm hồng" data-zoom><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div></div>
+          <div class="s7"><div class="post"><div class="ph"><i class="av"></i>bacte.vn<em>···</em></div><img src="assets/bacte-listing.jpg" alt="Bộ ảnh listing Shopee" data-zoom><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div></div>
+          <div class="s5"><div class="post"><div class="ph"><i class="av"></i>bacte.vn<em>···</em></div><img src="assets/bacte-98.jpg" alt="Poster chế phẩm sinh học 98%" data-zoom><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div></div>
+          <div class="s7" style="display:flex;flex-direction:column;gap:18px">
+            <div class="shot-card"><img src="assets/bacte-canva.jpg" alt="Bộ ảnh sale thiết kế trên Canva" data-zoom></div>
+            <div class="shot-card"><img src="assets/bacte-dashboard.jpg" alt="Dashboard video, lead, doanh thu" data-zoom style="max-height:420px"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- stream 3 -->
+      <div class="glass bar stream rv">
+        <div>
+          <div class="idx">03</div>
+          <h3>Facebook Ads: camp, CPL, chatbot</h3>
+          <ul class="ul">
+            <li>Nghiên cứu thị trường và đối thủ, đề xuất ý tưởng, định hướng nội dung mới cho các dòng sản phẩm.</li>
+            <li>Phân tích dữ liệu chiến dịch để đề xuất nội dung, campaign và phân nhóm đối tượng.</li>
+            <li>Theo dõi, tối ưu chatbot <b>Botcake</b>: viết và sửa kịch bản để tăng tỷ lệ chuyển đổi và số lead.</li>
+            <li>Điều chỉnh nội dung, cấu trúc campaign để tối ưu chi phí và hiệu suất.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="kpis" style="margin-top:0">
+            <div><b>100+</b><span>video quảng cáo</span></div>
+            <div><b>200tr+</b><span>doanh thu mang về</span></div>
+            <div><b>200K</b><span>CPL tối ưu (đ)</span></div>
+            <div><b>50K</b><span>chi phí/tin nhắn (đ)</span></div>
+          </div>
+          <div class="shot-card" style="margin-top:6px"><img src="assets/bacte-ads.jpg" alt="Kịch bản chatbot và dashboard quảng cáo" data-zoom></div>
+          <div class="resbox" style="margin-top:18px"><small>Doanh số team Ads đạt được</small><p>Góp phần vào doanh thu toàn team đạt <b>1,4 tỷ đồng</b>: 2.721 lead · 870 đơn · tỷ lệ chốt 31,97%.</p></div>
+          <div class="shot-card" style="margin-top:14px"><img src="assets/bacte-team-table.jpg" alt="Bảng doanh số team Ads" data-zoom></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 PERSONAL ================= -->
+<section class="chapter" id="ca-nhan">
+  <div class="wrap">
+    <div class="chapnav rv"><a href="#spencil">Spencil</a><a href="#abi">ABI House</a><a href="#bacte">BACTE</a><a href="#ca-nhan" class="on">Cá nhân</a></div>
+    <div class="plate rv" style="background:linear-gradient(120deg,#052a22 0%,#0e6a56 38%,#2aa57a 70%,#a8e0a0 100%)">
+      <div class="cat">cộng tác · xây kênh<b>YBOX, TikTok</b></div>
+      <span class="k">04</span>
+      <div class="label">YBOX · TikTok · Affiliate</div>
+      <h2>Một số dự án cá nhân khác</h2>
+      <p>Content tuyển dụng cho YBOX, tự xây kênh TikTok skincare “Học cách đẹp” và sản xuất video review cho TikTok Affiliate.</p>
+    </div>
+
+    <div class="pers">
+      <div class="glass bar prow rv">
+        <div class="post"><div class="ph"><i class="av"></i>ybox.vn<em>···</em></div><img src="assets/ybox.jpg" alt="Content tuyển dụng YBOX trước – sau" data-zoom><div class="pf"><span>♡</span><span>💬</span><span>↗</span><span>🔖</span></div></div>
+        <div>
+          <div class="tagline">YBOX · CTV Content Marketing · 5/2025 – 7/2025</div>
+          <h3>Content marketing tuyển dụng cho YBOX</h3>
+          <p>Viết content tuyển dụng trên Facebook và Threads, 3–5 bài mỗi tuần với nhiều format: review &amp; so sánh, mini story, testimonial, chia sẻ trải nghiệm.</p>
+          <div class="kpis" style="grid-template-columns:repeat(3,1fr)"><div><b>23K+</b><span>lượt xem, 262 tương tác</span></div><div><b>17</b><span>CV sau 2 tháng</span></div><div><b>87%</b><span>KPI · top 3 cả team</span></div></div>
+        </div>
+      </div>
+
+      <div class="glass bar prow rev rv">
+        <div>
+          <div class="tagline">TikTok · Xây kênh</div>
+          <h3>Kênh TikTok “Học cách đẹp”</h3>
+          <p>Kênh @hoccachdep: kiến thức skincare và mỹ phẩm dễ hiểu, thực tế và khoa học, giúp người trẻ chăm sóc da đúng cách. Tự lên ý tưởng, thiết kế ảnh (Canva), dựng clip (CapCut), theo dõi hiệu suất (TikTok Analytics), quản lý nội dung bằng Google Sheets, cập nhật xu hướng qua TikTok One.</p>
+          <div class="kpis" style="grid-template-columns:repeat(2,1fr)"><div><b>300K+</b><span>lượt xem sau 2 tháng</span></div><div><b>400</b><span>người theo dõi</span></div></div>
+        </div>
+        <div class="shot-card"><img src="assets/hoccachdep.jpg" alt="Kênh TikTok Học cách đẹp" data-zoom></div>
+      </div>
+
+      <div class="glass bar prow rv">
+        <div class="duo">
+          <div class="phone"><img src="assets/affiliate-profile.jpg" alt="Kênh TikTok affiliate" data-zoom></div>
+          <div class="phone"><img src="assets/affiliate-data.jpg" alt="Dữ liệu TikTok Shop affiliate" data-zoom></div>
+        </div>
+        <div>
+          <div class="tagline">TikTok Shop · Affiliate</div>
+          <h3>Video review cho TikTok Affiliate</h3>
+          <p>Có tài khoản TikTok Affiliate, trực tiếp xây dựng ý tưởng, viết kịch bản và sản xuất video review sản phẩm trên TikTok Shop.</p>
+          <div class="kpis" style="grid-template-columns:repeat(3,1fr)"><div><b>570K</b><span>view video cao nhất</span></div><div><b>1.478</b><span>follower</span></div><div><b>615K₫</b><span>GMV trong 1 ngày</span></div></div>
+          <div class="tools"><span class="chip">Lên ý tưởng</span><span class="chip">Viết kịch bản</span><span class="chip">Quay &amp; dựng video review</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="lien-he">
+  <div class="wrap">
+    <div class="cbox rv">
+      <div class="label" style="color:#effbe4">Liên hệ</div>
+      <h2>Cùng làm<br>việc nhé!</h2>
+      <p>Cần người làm content, video ngắn hay chạy Ads? Liên hệ mình qua điện thoại hoặc email.</p>
+      <div class="cgrid">
+        <a href="tel:0326027290"><small>Điện thoại</small><b>0326 027 290</b></a>
+        <a href="mailto:hangt88848@gmail.com"><small>Email</small><b>hangt88848@gmail.com</b></a>
+        <div><small>Khu vực</small><b>Dĩ An, Bình Dương</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>© 2026 Trần Thị Kim Hằng · Content Marketing Portfolio</footer>
+
+<div class="lb" id="lb"><button aria-label="Đóng">×</button><img alt=""></div>
+
+<script>
+// nav background on scroll
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',scrollY>30);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// bokeh particles
+const bk=document.getElementById('bokeh');
+for(let i=0;i<10;i++){const d=document.createElement('i');const s=4+Math.random()*12;
+  Object.assign(d.style,{width:s+'px',height:s+'px',left:Math.random()*100+'%',top:Math.random()*100+'%',opacity:(.25+Math.random()*.5).toFixed(2),animationDelay:(-Math.random()*14)+'s',animationDuration:(10+Math.random()*10)+'s'});bk.appendChild(d)}
+
+// marquee: duplicate content for a seamless loop
+const mq=document.getElementById('mq');mq.innerHTML+=mq.innerHTML;
+
+// language switch (VI / EN)
+const EN={"Giới thiệu": "About", "Dự án": "Projects", "Liên hệ": "Contact", "Xin chào, mình là": "Hello, I'm", "Content Marketing · Video ngắn · Ads": "Content Marketing · Short-form Video · Ads", "Có 2 năm kinh nghiệm trong lĩnh vực Digital Marketing: viết content, edit video, xây kênh và Facebook Ads. Sử dụng các công cụ Canva, CapCut, WordPress, Figma; đã tốt nghiệp đại học chuyên ngành Quản trị thương mại điện tử. Định hướng phát triển lâu dài trong lĩnh vực Marketing.": "2 years of experience in Digital Marketing: content writing, video editing, channel building and Facebook Ads. Skilled in Canva, CapCut, WordPress and Figma; holds a bachelor's degree in E-commerce Management. Aiming for a long-term career in Marketing.", "Công cụ chính": "Main tools", "Ảnh chân dung Kim Hằng": "Portrait of Kim Hang", "Kênh MXH đã vận hành": "Social channels managed", "Lượt xem reel viral": "Views on viral reel", "Video content đã sản xuất": "Content videos produced", "Xây kênh TikTok": "TikTok Channel Building", "4 dự án thật, có số liệu và ảnh chụp kết quả. Bấm vào từng mục để đi tới phần đó.": "4 real projects with data and result screenshots. Click an item to jump to it.", "Mục lục": "Contents", "Dự án cá nhân": "Personal projects", "01 — Giới thiệu": "01 — About", "Kỹ năng": "Skills", "Công cụ": "Tools", "Từ lên ý tưởng, viết kịch bản, tạo hình bằng AI đến dựng video và chạy quảng cáo: mình làm trọn một vòng nội dung và đo bằng số liệu.": "From ideas, scripts and AI visuals to video editing and running ads: I handle the full content cycle and measure it with data.", "Công cụ làm nội dung": "Content tools", "Thiết kế ảnh, dựng video, quản lý web và chạy quảng cáo hằng ngày.": "Daily design, video editing, website management and ad campaigns.", "Shopify cơ bản": "Shopify (basic)", "AI tạo hình & video": "AI for images & video", "Dùng AI để ra ý tưởng nhanh, tạo hình ảnh, giọng đọc và chuyển động cho video.": "Using AI to brainstorm fast and create images, voiceovers and motion for videos.", "Google AI Studio (giọng đọc)": "Google AI Studio (voiceover)", "Thế mạnh": "Strengths", "Viết kịch bản Hook → CTA": "Hook → CTA scriptwriting", "Bắt trend Douyin/TikTok": "Spotting Douyin/TikTok trends", "Đọc số liệu & tối ưu": "Reading data & optimizing", "Đứng trước ống kính, tự quay & dẫn": "On camera: self-filmed & hosted", "2 năm": "2 years", "kinh nghiệm Digital Marketing: content, video, xây kênh, Ads": "of Digital Marketing: content, video, channels, Ads", "6 dự án": "6 projects", "nội thất, nông nghiệp, giáo dục, làm đẹp, TikTok Shop": "interior design, agriculture, education, beauty, TikTok Shop", "Cử nhân": "Bachelor's", "Quản trị thương mại điện tử": "E-commerce Management", "02 — Dự án nổi bật": "02 — Featured projects", "đã làm": "I've done", "Bấm vào từng dự án để xem bối cảnh, việc mình làm, kết quả và ảnh chụp số liệu thật.": "Click a project to see the context, what I did, the results and real data screenshots.", "Spencil · 4 fanpage": "Spencil · 4 fanpages", "Vượt KPI +1.000 follower (đạt 2.8K), reels tăng 14 → 110/tháng. Kèm Spencil Việt Nam, Spencil Marketing, Spencil Furniture.": "Beat the +1,000 follower KPI (reached 2.8K); reels grew from 14 → 110/month. Plus Spencil Vietnam, Spencil Marketing, Spencil Furniture.", "Xem dự án": "View project", "Phát triển kênh Facebook, TikTok cho đơn vị thiết kế nội thất, ngoại thất nhà phố, biệt thự, quán ăn.": "Grew Facebook and TikTok channels for an interior & exterior design firm (townhouses, villas, restaurants).", "Content · Ads · 3 tháng": "Content · Ads · 3 months", "Công ty phân bón sinh học: xây kênh TikTok, Facebook, content marketing và Facebook Ads — 300+ video, doanh thu Ads trên 300 triệu.": "Bio-fertilizer company: built TikTok & Facebook channels, content marketing and Facebook Ads — 300+ videos, over 300M VND in ad revenue.", "Cá nhân · YBOX · TikTok": "Personal · YBOX · TikTok", "Dự án cá nhân khác": "Other personal projects", "Content tuyển dụng cho YBOX, kênh TikTok skincare “Học cách đẹp” và video review TikTok Affiliate.": "Recruitment content for YBOX, the skincare TikTok channel “Học cách đẹp” and TikTok Affiliate review videos.", "Cá nhân": "Personal", "Thiết kế nội thất 3D cho salon, nhà hàng, cafe": "3D interior design for salons, restaurants, cafés", "Vượt KPI +1.000 follower cho fanpage Spencil": "Beat the +1,000 follower KPI for the Spencil fanpage", "Spencil thiết kế nội thất 3D cho tiệm nail, nhà hàng, cafe tại Mỹ và Việt Nam. Mình phụ trách nội dung video cho fanpage Spencil, thiết kế ảnh bìa và edit video reels cho Spencil Việt Nam, quản lý fanpage Spencil Marketing, đồng thời xây dựng từ đầu fanpage Spencil Furniture.": "Spencil does 3D interior design for nail salons, restaurants and cafés in the US and Vietnam. I run video content for the Spencil fanpage, design covers and edit reels for Spencil Vietnam, manage the Spencil Marketing fanpage, and built the Spencil Furniture fanpage from scratch.", "Vai trò": "Role", "Thời gian": "Period", "Từ tháng 7": "Since July", "Kênh": "Channel", "Kết quả nổi bật": "Key result", "+2.8K follower mới": "+2.8K new followers", "Bối cảnh": "Context", "Spencil thiết kế 3D và thi công tiệm nail, nhà hàng, cafe tại Mỹ. Cần video đều đặn để thu hút chủ tiệm.": "Spencil designs nail salons, restaurants and cafés in the US in 3D and needed a steady flow of videos to attract salon owners.", "Mục tiêu": "Goal", "KPI tăng 1.000 follower cho fanpage, kéo chủ tiệm comment, inbox để được tư vấn.": "KPI of +1,000 fanpage followers and getting salon owners to comment and message for a consultation.", "Mình đã làm": "What I did", "Tăng từ 14 lên 110 reels/tháng, chuyển hẳn sang video ngắn. Làm bằng ChatGPT, Flow, Magnific, Claude, CapCut.": "Scaled from 14 to 110 reels/month and shifted fully to short-form video, using ChatGPT, Flow, Magnific, Claude and CapCut.", "Kết quả": "Results", "+2.814 follower mới từ tháng 7, đạt 281% KPI. Tháng 10 tăng gấp 7 lần tháng 7.": "+2,814 new followers since July — 281% of KPI. October grew 7× more than July.", "Tăng trưởng theo tháng · Fanpage Spencil": "Monthly growth · Spencil fanpage", "KPI +1.000 follower: đạt 2.814 follower mới": "KPI +1,000 followers: reached 2,814 new followers", "Tháng 10 là tháng bùng nổ nhờ chiến dịch đổi chiến lược nội dung.": "October was the breakout month, thanks to a change in content strategy.", "follower mới từ tháng 7 đến 15/11": "new followers from July to Nov 15", "KPI 1.000 follower đã đạt": "of the 1,000-follower KPI reached", "số reels mỗi tháng (14 → 110)": "reels per month (14 → 110)", "lượt xem tháng 10 so với tháng 8": "views in October vs. August", "Follower mới mỗi tháng": "New followers per month", "Đổi chiến lược": "New strategy", "T7": "Jul", "T8": "Aug", "T9": "Sep", "T10": "Oct", "T11*": "Nov*", "* Tháng 11 tính đến ngày 15": "* November counted up to the 15th", "Video đăng & kết quả theo tháng": "Videos posted & results by month", "Tháng": "Month", "Bài khác": "Other posts", "Follower mới": "New followers", "Lượt xem": "Views", "Tháng nổi bật": "Standout month", "×7 follower so với T7": "×7 followers vs. July", "★ Chiến dịch đổi chiến lược": "★ Strategy-change campaign", "Đổi cách làm nội dung: chuyển hẳn sang video ngắn, tăng từ 13 lên 110 reels/tháng, tạo hình bằng AI để ra video nhanh hơn. Kết quả tháng 10:": "Changed the content approach: went fully short-form, scaled from 13 to 110 reels/month and used AI visuals to produce videos faster. October results:", "1.127 follower mới": "1,127 new followers", "(+281% so với T9) và": "(+281% vs. September) and", "626K lượt xem": "626K views", ", gấp 3 lần tháng 8.": ", 3× August.", "Nguồn: Meta Business Suite – Thông tin chi tiết page Spencil (1/7 – 15/11/2026). Reels và bài khác chỉ tính bài đăng trên Facebook.": "Source: Meta Business Suite – Spencil page insights (Jul 1 – Nov 15, 2026). Reels and other posts count Facebook posts only.", "Xem video trên Facebook": "Watch on Facebook", "Reel 1 quầy lễ tân 10 phong cách": "Reel: 1 reception desk, 10 styles", "Xem video ↗": "Watch video ↗", "★ Video viral nhất · Page Spencil · 13/10/2026": "★ Most viral video · Spencil page · Oct 13, 2026", "“1 quầy lễ tân, 10 phong cách. Bạn chọn số mấy?”": "“1 reception desk, 10 styles. Which number would you pick?”", "Tự tạo toàn bộ hình ảnh bằng ChatGPT và edit video bằng CapCut. Video đặt câu hỏi, mời khách comment số mẫu quầy lễ tân yêu thích để Spencil lên ý tưởng decor riêng cho tiệm.": "Created every visual with ChatGPT and edited in CapCut. The video asks viewers to comment the number of their favorite desk so Spencil can sketch a custom decor idea for their salon.", "lượt xem": "views", "cảm xúc": "reactions", "chia sẻ": "shares", "bình luận": "comments", "ChatGPT · tạo ảnh": "ChatGPT · images", "CapCut · edit video": "CapCut · video editing", "▶ Xem video trên Facebook": "▶ Watch on Facebook", "Nguồn:": "Source:", "(số liệu công khai, 11/11/2026)": "(public data, Nov 11, 2026)", "Video AI 5 điều cần nắm trước khi làm tiệm": "AI video: 5 things to know before building a salon", "★ Video AI · Page Spencil · 2/11/2026": "★ AI video · Spencil page · Nov 2, 2026", "“Có giống hình tôi đưa đâu?!”: 5 điều cần nắm trước khi làm tiệm": "“That's not what I showed you?!”: 5 things to know before building a salon", "Tự lên content và dựng video 1:26 bằng Flow kết hợp Claude. Mở đầu bằng nỗi đau của chủ tiệm khi tiệm làm xong không giống thiết kế, sau đó đưa ra 5 điều cần nắm trước khi thi công và kêu gọi inbox Spencil.": "Wrote and produced a 1:26 video with Flow and Claude. It opens with an owner's pain when the finished salon doesn't match the design, then gives 5 things to know before construction and invites viewers to message Spencil.", "thời lượng": "length", "Flow · dựng video AI": "Flow · AI video", "Claude · content & kịch bản": "Claude · content & script", "★ Mình đứng trước ống kính · Page Spencil": "★ Me on camera · Spencil page", "Tự lên kịch bản, quay và edit": "Scripted, filmed and edited by me", "Kịch bản": "Script", "Dẫn & diễn": "Hosting", "Quay": "Filming", "Những reel có mặt mình: tự viết kịch bản, tự đứng trước ống kính dẫn chuyện, tự quay và dựng. Mỗi clip lấy một vấn đề thật của chủ tiệm nail để kể bằng ngôn ngữ gần gũi.": "Reels featuring me: I wrote the scripts, hosted on camera, filmed and edited them. Each clip takes a real problem nail salon owners face and tells it in a friendly, down-to-earth way.", "Xem reel trên Facebook": "Watch the reel on Facebook", "Kim Hằng dẫn reel: Từ mặt bằng thô đến tổ hợp làm đẹp đủ dịch vụ": "Kim Hang hosting: From a bare shell to a full-service beauty space", "Từ mặt bằng thô đến tổ hợp làm đẹp đủ dịch vụ": "From a bare shell to a full-service beauty space", "Kể hành trình một tiệm từ mặt bằng trống đến khi hoàn thiện, nhấn vào cách dẫn đường trải nghiệm khách.": "The journey of a salon from an empty space to the finished result, focusing on how the layout guides the customer experience.", "Xem reel": "Watch reel", "Kim Hằng dẫn reel: Đừng chốt layout trước khi xem clip này": "Kim Hang hosting: Don't lock in your layout before watching this", "Đừng chốt layout trước khi xem clip này": "Don't lock in your layout before watching this", "Phân tích đề bài khách hàng và lý do quyết định bỏ bớt 4 bàn manicure để tiệm vận hành trơn tru hơn.": "Breaking down a client brief and why we cut 4 manicure tables so the salon runs more smoothly.", "Kim Hằng dẫn reel: Đừng cố lấp đầy mọi khoảng trống": "Kim Hang hosting: Don't try to fill every empty space", "Đừng cố lấp đầy mọi khoảng trống": "Don't try to fill every empty space", "Vì sao khoảng \"thở\" trong tiệm nail mới là thứ làm salon trông cao cấp và dễ chịu.": "Why “breathing room” is what makes a nail salon feel upscale and comfortable.", "Kim Hằng dẫn reel: Remodel tiệm mà vẫn đón khách mỗi ngày": "Kim Hang hosting: Remodeling while still serving customers every day", "Remodel tiệm mà vẫn đón khách mỗi ngày": "Remodeling while still serving customers every day", "Thử thách Spencil chưa từng gặp: sửa tiệm khi tiệm vẫn phải mở cửa, và cách giải quyết.": "A challenge Spencil had never faced: renovating a salon that has to stay open, and how we solved it.", "★ Video 3D chuyển động · Magnific": "★ Animated 3D video · Magnific", "Biến ảnh render 3D thành video chuyển động": "Turning 3D renders into motion video", "Lấy ảnh render 3D thiết kế tiệm, dùng Magnific tạo chuyển động camera để có video giới thiệu không gian sống động mà không cần quay thực tế.": "Took 3D salon renders and used Magnific to add camera motion, creating lively space walkthroughs without any real filming.", "Magnific · tạo chuyển động": "Magnific · motion", "4 fanpage mình phụ trách": "The 4 fanpages I manage", "Mỗi page một vai trò": "Each page, a different role", "16K người theo dõi · 94% đề xuất": "16K followers · 94% recommend", "Bắt đầu làm video reels cho page từ tháng 7.": "Started making reels for the page in July.", "Reel viral nhất": "Most viral reel", "10 reel gần nhất": "Last 10 reels", "Trung bình/reel": "Average/reel", "▶ Xem reels của page": "▶ See the page's reels", "Dựng từ con số 0": "Built from zero", "Xây dựng toàn bộ fanpage nội thất tiệm nail: nhận diện, nội dung, video reels.": "Built the whole nail-salon furniture fanpage: branding, content, video reels.", "Reel cao nhất": "Top reel", "Reel đã đăng": "Reels posted", "Spencil Việt Nam": "Spencil Vietnam", "Ảnh bìa & edit video reels": "Covers & reel editing", "Làm lại 18 ảnh bìa reel theo tông ngà – đất nung của thương hiệu để page đồng bộ, chuyên nghiệp hơn.": "Redesigned 18 reel covers in the brand's ivory–terracotta palette for a more consistent, professional page.", "Video reels đã edit": "Reels edited", "Video cao nhất": "Top video", "Tổng lượt xem": "Total views", "Quản lý page agency marketing": "Managing a marketing agency page", "Dịch vụ marketing cho tiệm nail, salon tóc, spa, nhà hàng: lên kế hoạch nội dung và đăng video reels.": "Marketing services for nail salons, hair salons, spas and restaurants: content planning and posting reels.", "Người theo dõi": "Followers", "Nguồn: mục Reels của facebook.com/spencilco, /spencilfurniture, /spencilvi, /spencilmarketingNail (số liệu công khai, 11/2026)": "Source: Reels tabs of facebook.com/spencilco, /spencilfurniture, /spencilvi, /spencilmarketingNail (public data, Nov 2026)", "Dẫn chứng": "Evidence", "Ảnh chụp từ Facebook (11/2026)": "Facebook screenshots (Nov 2026)", "Reel viral: 472 cảm xúc · 13 bình luận · 70K lượt xem": "Viral reel: 472 reactions · 13 comments · 70K views", "Video AI (Flow + Claude): 55 cảm xúc · 1 bình luận · 16K lượt xem": "AI video (Flow + Claude): 55 reactions · 1 comment · 16K views", "Mục Reels page Spencil": "Spencil page Reels tab", "Mục Reels page Spencil (16K người theo dõi), lượt xem từng reel": "Spencil page Reels tab (16K followers), views per reel", "Mục Reels page Spencil Furniture": "Spencil Furniture page Reels tab", "Mục Reels page Spencil Furniture, bộ reel theo nhận diện thương hiệu": "Spencil Furniture page Reels tab, reels following the brand identity", "Nội thất · Ngoại thất nhà phố, biệt thự, quán ăn": "Interiors · Exteriors for townhouses, villas, restaurants", "Phát triển kênh Facebook, TikTok cho ABI HOUSE": "Growing Facebook & TikTok for ABI HOUSE", "ABI HOUSE thiết kế, thi công nội thất và ngoại thất nhà phố, biệt thự, quán ăn, cafe, văn phòng tại TP.HCM. Công việc freelancer: dựng toàn bộ kênh Facebook và TikTok.": "ABI HOUSE designs and builds interiors and exteriors for townhouses, villas, restaurants, cafés and offices in Ho Chi Minh City. Freelance work: built their entire Facebook and TikTok presence.", "Xây kênh & dựng video": "Channel building & video", "Hình thức": "Type", "70K view video viral": "70K views on viral video", "ABI HOUSE thiết kế, thi công nội ngoại thất nhà phố, biệt thự, quán ăn tại TP.HCM, cần kênh mạng xã hội từ đầu.": "ABI HOUSE designs and builds townhouses, villas and restaurants in Ho Chi Minh City and needed social channels from scratch.", "Có kênh hoạt động đều, giới thiệu công trình đẹp và tạo khách hàng tiềm năng.": "Consistently active channels that showcase projects and generate leads.", "Xây toàn bộ kênh Facebook, TikTok: định hướng nội dung, quay dựng reels công trình.": "Built the Facebook and TikTok channels end to end: content direction, filming and editing project reels.", "1.1K người theo dõi. Video viral nhất đạt 70K lượt xem.": "1.1K followers. The most viral video reached 70K views.", "Mục Reels page ABI HOUSE": "ABI HOUSE page Reels tab", "Fanpage · 1.1K người theo dõi": "Fanpage · 1.1K followers", "Xây dựng toàn bộ kênh: định hướng nội dung, video reels giới thiệu công trình.": "Built the whole channel: content direction and reels showcasing projects.", "view video viral nhất": "views on the top video", "người theo dõi page": "page followers", "view trung bình/reel": "average views/reel", "▶ Xem reels ABI HOUSE": "▶ See ABI HOUSE reels", ", mục Reels & Video (số liệu công khai, 11/2026)": ", Reels & Videos tab (public data, Nov 2026)", "Công ty phân bón sinh học": "Bio-fertilizer company", "BACTE: xây kênh, content và Facebook Ads": "BACTE: channels, content and Facebook Ads", "Ba mảng công việc trong 3 tháng tại BACTE: xây kênh organic TikTok, Facebook; content marketing (ảnh & video); chạy và tối ưu Facebook Ads.": "Three areas of work over 3 months at BACTE: organic TikTok & Facebook channels; content marketing (images & video); running and optimizing Facebook Ads.", "3 tháng": "3 months", "300+ video content": "300+ content videos", "BACTE là công ty phân bón sinh học, cần kênh organic và quảng cáo để tiếp cận nhà vườn.": "BACTE is a bio-fertilizer company that needed organic channels and ads to reach farmers.", "Xây kênh TikTok, Facebook, sản xuất content đều và chạy Facebook Ads hiệu quả.": "Build TikTok and Facebook channels, produce content consistently and run effective Facebook Ads.", "Research xu hướng, lên kế hoạch content đa kênh, dựng video, chạy và tối ưu Facebook Ads.": "Trend research, multi-channel content planning, video editing, running and optimizing Facebook Ads.", "Hơn 300 video content sau 3 tháng, có nguồn lead tự nhiên ổn định từ fanpage.": "Over 300 content videos in 3 months and a steady flow of organic leads from the fanpage.", "video đã sản xuất (dashboard cá nhân)": "videos produced (personal dashboard)", "tổng lead": "total leads", "323tr": "323M ₫", "doanh thu từ video": "revenue from videos", "1,4 tỷ": "1.4B ₫", "doanh thu toàn team Ads": "total Ads team revenue", "Xây kênh organic TikTok, Facebook": "Organic TikTok & Facebook channels", "Research xu hướng và nội dung từ": "Researched trends and content from", "và các nguồn tin ngành để xác định ngách nông nghiệp tiềm năng, phù hợp chiến lược sản phẩm.": "and industry sources to find promising agriculture niches that fit the product strategy.", "Lập kế hoạch và triển khai content đa kênh, 1–2 bài mỗi ngày trên mỗi nền tảng, sản xuất bằng": "Planned and ran multi-channel content, 1–2 posts per day on each platform, produced with", "Theo dõi hiệu quả, tối ưu format và thông điệp theo từng nhóm khách hàng.": "Tracked performance and optimized formats and messages for each customer segment.", "Nguồn lead tự nhiên ổn định từ fanpage; fanpage tăng trưởng tốt, tương tác cao, đủ “độ khỏe” để chạy quảng cáo.": "A steady flow of organic leads; the fanpage grew well with high engagement and became “healthy” enough to run ads.", "Kênh TikTok bacte.active.thn": "TikTok channel bacte.active.thn", "Kênh TikTok bacteactive": "TikTok channel bacteactive", "Bảng kế hoạch Build kênh organic": "Organic channel-building plan", "Content marketing: ảnh & video": "Content marketing: images & video", "Thiết kế bộ ảnh": "Designed image sets for", "và nhiều ảnh sale bằng Canva.": "and many sales images in Canva.", "Viết kịch bản video theo bố cục chuẩn:": "Wrote video scripts with a proven structure:", "Hook → nỗi đau khách hàng → giải pháp → USP → hướng dẫn dùng → CTA": "Hook → customer pain → solution → USP → how to use → CTA", "Tạo giọng đọc AI (Google AI Studio), chọn source và dựng video trên CapCut.": "Generated AI voiceovers (Google AI Studio), picked footage and edited in CapCut.", "Hơn 300 video sau 3 tháng. Doanh thu chạy Ads từ các video đạt hơn 300 triệu, nhiều video win với câu hook mới.": "Over 300 videos in 3 months. Ad revenue from these videos topped 300M VND, with many winning videos built on new hooks.", "QR link Drive video win": "QR link to the winning videos on Drive", "Quét hoặc bấm xem video win ↗": "Scan or click to see winning videos ↗", "Link Drive một số video quảng cáo thắng": "Drive link to some winning ad videos", "Ảnh listing Thán thư nấm hồng": "Listing image: pink-fungus disease treatment", "Bộ ảnh listing Shopee": "Shopee listing images", "Poster chế phẩm sinh học 98%": "Poster: 98% bio-product", "Bộ ảnh sale thiết kế trên Canva": "Sales images designed in Canva", "Dashboard video, lead, doanh thu": "Dashboard: videos, leads, revenue", "Facebook Ads: camp, CPL, chatbot": "Facebook Ads: campaigns, CPL, chatbot", "Nghiên cứu thị trường và đối thủ, đề xuất ý tưởng, định hướng nội dung mới cho các dòng sản phẩm.": "Researched the market and competitors, proposed ideas and new content directions for product lines.", "Phân tích dữ liệu chiến dịch để đề xuất nội dung, campaign và phân nhóm đối tượng.": "Analyzed campaign data to recommend content, campaigns and audience segments.", "Theo dõi, tối ưu chatbot": "Monitored and optimized the", ": viết và sửa kịch bản để tăng tỷ lệ chuyển đổi và số lead.": " chatbot: wrote and revised scripts to raise conversion rate and lead count.", "Điều chỉnh nội dung, cấu trúc campaign để tối ưu chi phí và hiệu suất.": "Adjusted content and campaign structure to optimize cost and performance.", "video quảng cáo": "ad videos", "200tr+": "200M+ ₫", "doanh thu mang về": "revenue generated", "CPL tối ưu (đ)": "optimized CPL (₫)", "chi phí/tin nhắn (đ)": "cost per message (₫)", "Kịch bản chatbot và dashboard quảng cáo": "Chatbot script and ads dashboard", "Doanh số team Ads đạt được": "Ads team sales achieved", "Góp phần vào doanh thu toàn team đạt": "Contributed to total team revenue of", "1,4 tỷ đồng": "1.4 billion VND", ": 2.721 lead · 870 đơn · tỷ lệ chốt 31,97%.": ": 2,721 leads · 870 orders · 31.97% close rate.", "Bảng doanh số team Ads": "Ads team sales sheet", "cộng tác · xây kênh": "collaboration · channels", "Một số dự án cá nhân khác": "Other personal projects", "Content tuyển dụng cho YBOX, tự xây kênh TikTok skincare “Học cách đẹp” và sản xuất video review cho TikTok Affiliate.": "Recruitment content for YBOX, my own skincare TikTok channel “Học cách đẹp”, and review videos for TikTok Affiliate.", "Content tuyển dụng YBOX trước – sau": "YBOX recruitment content, before – after", "YBOX · CTV Content Marketing · 5/2025 – 7/2025": "YBOX · Content Marketing Collaborator · May – Jul 2025", "Content marketing tuyển dụng cho YBOX": "Recruitment content marketing for YBOX", "Viết content tuyển dụng trên Facebook và Threads, 3–5 bài mỗi tuần với nhiều format: review & so sánh, mini story, testimonial, chia sẻ trải nghiệm.": "Wrote recruitment content for Facebook and Threads, 3–5 posts a week in many formats: reviews & comparisons, mini stories, testimonials, experience sharing.", "lượt xem, 262 tương tác": "views, 262 engagements", "CV sau 2 tháng": "CVs in 2 months", "KPI · top 3 cả team": "KPI · top 3 in the team", "TikTok · Xây kênh": "TikTok · Channel building", "Kênh TikTok “Học cách đẹp”": "TikTok channel “Học cách đẹp” (Learn to be beautiful)", "Kênh @hoccachdep: kiến thức skincare và mỹ phẩm dễ hiểu, thực tế và khoa học, giúp người trẻ chăm sóc da đúng cách. Tự lên ý tưởng, thiết kế ảnh (Canva), dựng clip (CapCut), theo dõi hiệu suất (TikTok Analytics), quản lý nội dung bằng Google Sheets, cập nhật xu hướng qua TikTok One.": "@hoccachdep shares easy, practical, science-based skincare and cosmetics tips to help young people care for their skin. I came up with ideas, designed images (Canva), edited clips (CapCut), tracked performance (TikTok Analytics), managed content in Google Sheets and followed trends via TikTok One.", "lượt xem sau 2 tháng": "views in 2 months", "người theo dõi": "followers", "Kênh TikTok Học cách đẹp": "TikTok channel Học cách đẹp", "Kênh TikTok affiliate": "TikTok affiliate channel", "Dữ liệu TikTok Shop affiliate": "TikTok Shop affiliate data", "Video review cho TikTok Affiliate": "Review videos for TikTok Affiliate", "Có tài khoản TikTok Affiliate, trực tiếp xây dựng ý tưởng, viết kịch bản và sản xuất video review sản phẩm trên TikTok Shop.": "Ran my own TikTok Affiliate account: came up with ideas, wrote scripts and produced product review videos on TikTok Shop.", "view video cao nhất": "views on top video", "GMV trong 1 ngày": "GMV in a single day", "Lên ý tưởng": "Ideation", "Viết kịch bản": "Scriptwriting", "Quay & dựng video review": "Filming & editing reviews", "Cùng làm": "Let's work", "việc nhé!": "together!", "Cần người làm content, video ngắn hay chạy Ads? Liên hệ mình qua điện thoại hoặc email.": "Need someone for content, short-form video or Ads? Reach me by phone or email.", "Điện thoại": "Phone", "Khu vực": "Location", "Dĩ An, Bình Dương": "Di An, Binh Duong, Vietnam", "© 2026 Trần Thị Kim Hằng · Content Marketing Portfolio": "© 2026 Tran Thi Kim Hang · Content Marketing Portfolio", "Đóng": "Close", "listing Shopee, POSM": "Shopee listings, POSM", "Kim Hằng — Content Marketing Portfolio": "Kim Hang — Content Marketing Portfolio"};
+const T=[],A=[];
+(function collect(n){for(const c of n.childNodes){if(c.nodeType===3){const k=c.nodeValue.replace(/\s+/g,' ').trim();if(k&&EN[k]!==undefined)T.push([c,c.nodeValue,EN[k]])}else if(c.nodeType===1&&!/^(SCRIPT|STYLE)$/.test(c.tagName))collect(c)}})(document.body);
+document.querySelectorAll('[alt],[title],[aria-label]').forEach(el=>['alt','title','aria-label'].forEach(a=>{const v=el.getAttribute(a);if(v&&EN[v.trim()]!==undefined)A.push([el,a,v,EN[v.trim()]])}));
+const DOC={vi:[document.title,document.querySelector('meta[name=description]').content],en:['Kim Hang — Content Marketing Portfolio','Portfolio of Tran Thi Kim Hang: content marketing, short-form video, channel building and Facebook Ads.']};
+function setLang(l){
+  T.forEach(([n,vi,en])=>{n.nodeValue=l==='en'?vi.match(/^\s*/)[0]+en+vi.match(/\s*$/)[0]:vi});
+  A.forEach(([el,a,vi,en])=>el.setAttribute(a,l==='en'?en:vi));
+  document.documentElement.lang=l;document.title=DOC[l][0];document.querySelector('meta[name=description]').content=DOC[l][1];
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  try{localStorage.setItem('kh-lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+const qs=new URLSearchParams(location.search).get('lang');let saved=null;try{saved=localStorage.getItem('kh-lang')}catch(e){}
+const L0=qs||saved||((navigator.language||'').toLowerCase().startsWith('vi')?'vi':'vi');if(L0==='en')setLang('en');
+
+// count-up
+const fmt=(n,sep)=>sep?n.toLocaleString('vi-VN'):String(n);
+function countUp(el){const t=+el.dataset.count,suf=el.dataset.suffix||'',sep=el.dataset.sep;const t0=performance.now(),dur=1400;
+  (function step(now){const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(t*e),sep)+suf;if(p<1)requestAnimationFrame(step)})(t0)}
+
+// reveal + triggers
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');
+  el.querySelectorAll('[data-count]').forEach(countUp);
+  if(el.querySelector('#bars'))el.querySelectorAll('#bars i').forEach((b,i)=>setTimeout(()=>b.style.height=b.dataset.h+'%',120*i));
+  io.unobserve(el)}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// lightbox
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+document.querySelectorAll('[data-zoom]').forEach(img=>img.addEventListener('click',()=>{lbi.src=img.src;lbi.alt=img.alt;lb.classList.add('open')}));
+document.querySelectorAll('.shot-card').forEach(c=>{const im=c.querySelector('img');if(im&&!im.hasAttribute('data-zoom'))c.addEventListener('click',()=>{lbi.src=im.src;lb.classList.add('open')})});
+lb.addEventListener('click',()=>lb.classList.remove('open'));
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
